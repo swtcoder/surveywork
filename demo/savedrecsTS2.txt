@@ -1,0 +1,1407 @@
+﻿FN Clarivate Analytics Web of Science
+VR 1.0
+PT J
+AU Ahmed, Muhammad Farhan
+   Masood, Khayyam
+   Fremont, Vincent
+   Fantoni, Isabelle
+TI Active SLAM: A Review on Last Decade
+SO SENSORS
+VL 23
+IS 19
+AR 8097
+DI 10.3390/s23198097
+DT Review
+PD OCT 2023
+PY 2023
+AB This article presents a comprehensive review of the Active Simultaneous
+   Localization and Mapping (A-SLAM) research conducted over the past
+   decade. It explores the formulation, applications, and methodologies
+   employed in A-SLAM, particularly in trajectory generation and
+   control-action selection, drawing on concepts from Information Theory
+   (IT) and the Theory of Optimal Experimental Design (TOED). This review
+   includes both qualitative and quantitative analyses of various
+   approaches, deployment scenarios, configurations, path-planning methods,
+   and utility functions within A-SLAM research. Furthermore, this article
+   introduces a novel analysis of Active Collaborative SLAM (AC-SLAM),
+   focusing on collaborative aspects within SLAM systems. It includes a
+   thorough examination of collaborative parameters and approaches,
+   supported by both qualitative and statistical assessments. This study
+   also identifies limitations in the existing literature and suggests
+   potential avenues for future research. This survey serves as a valuable
+   resource for researchers seeking insights into A-SLAM methods and
+   techniques, offering a current overview of A-SLAM formulation.
+RI Masood, Khayyam/B-1995-2014; AHMED, Muhammad Farhan/; FREMONT, Vincent/
+OI Masood, Khayyam/0000-0003-4943-0178; AHMED, Muhammad
+   Farhan/0000-0001-6034-3409; FREMONT, Vincent/0000-0002-1627-2241
+TC 46
+Z8 2
+ZA 0
+ZS 0
+ZR 0
+ZB 0
+Z9 53
+EI 1424-8220
+DA 2023-10-30
+UT WOS:001083730900001
+PM 37836928
+ER
+
+PT J
+AU Sun Yongquan
+   Tian Hongli
+Z2 孙永全
+   田红丽
+TI Overview of visual inertial SLAM
+Z1 视觉惯性SLAM综述
+Z3 计算机应用研究
+SO Application Research of Computers
+VL 36
+IS 12
+BP 3530
+EP 3533,3552
+AR 1001-3695(2019)36:12<3530:SJGXSZ>2.0.TX;2-Q
+DT Review
+PD 2019
+PY 2019
+AB This paper researched visual SLAM,inertial navigation and visual inertia
+   SLAM,and introduced some specific details about the frame structure and
+   subdivision of visual SLAM. Besides,this paper also listed the excellent
+   visual SLAM model in recent years. In the last part,it analyzed and
+   compared the existing open source visual inertia SLAM of different
+   factions based on visual inertial odometry(VIO), and discussed the
+   development trend and trend of visual inertia SLAM.
+Z4 对视觉SLAM、惯性导航和视觉惯性SLAM进行了介绍,详细介绍了视觉SLAM的框架结构和细分部分,罗列了近年来出色的视觉SLAM模型。最后在视觉
+   惯性里程计的(visual inertial
+   odometry,VIO)基础上对现有的不同派别的开源视觉惯性SLAM进行深入分析与比较,探讨视觉惯性SLAM的发展趋势与动向。
+TC 2
+ZB 0
+ZR 0
+ZA 0
+Z8 5
+ZS 0
+Z9 7
+SN 1001-3695
+DA 2020-02-27
+UT CSCD:6629353
+ER
+
+PT J
+AU Ran, Yingying
+   Xu, Xiaobin
+   Tan, Zhiying
+   Luo, Minzhou
+TI A Review of 2D Lidar SLAM Research
+SO REMOTE SENSING
+VL 17
+IS 7
+AR 1214
+DI 10.3390/rs17071214
+DT Review
+PD MAR 28 2025
+PY 2025
+AB Two-dimensional (2D) simultaneous localization and mapping (SLAM) is a
+   key technology for intelligent indoor robots. By using a map generated
+   via SLAM, the robot can navigate and perform specific tasks. This paper
+   reviews the progress of 2D Lidar SLAM algorithms based on four
+   principles: filter-based SLAM, matching-based SLAM, graph
+   optimization-based SLAM, and deep learning-based SLAM, highlighting
+   their advantages, disadvantages, and applicability. Additionally, two
+   key research topics in 2D Lidar SLAM are presented: solutions for
+   dynamic objects during mapping and the fusion of 2D Lidar and vision
+   data. Finally, the development trends of 2D SLAM are discussed.
+RI Xu, Xiaobin/GZG-6910-2022; ran, yingying/GZG-7023-2022
+ZB 0
+TC 14
+ZA 0
+ZS 0
+ZR 0
+Z8 0
+Z9 14
+EI 2072-4292
+DA 2025-04-19
+UT WOS:001464294800001
+ER
+
+PT J
+AU Wang, X.
+   Zuo, Y.
+TI Advances in visual SLAM research
+SO CAAI Transactions on Intelligent Systems
+VL 15
+IS 5
+BP 825
+EP 34
+DI 10.11992/tis.202004023
+DT Journal Paper
+PD 2020
+PY 2020
+AB Visual SLAM, i.e., simultaneous localization and mapping with cameras,
+   plays an important role in the navigation of robots, unmanned aerial
+   vehicles, and unmanned vehicles. As the location accuracy affects the
+   obstacle avoidance accuracy and the mapping quality directly affects the
+   path planning performance, the visual SLAM algorithm is the core aspect
+   of intelligent mobile applications. This paper introduces the
+   architecture of the mainstream visual SLAM system, including several
+   common visual sensors, the function of the front end, and the optimized
+   back end. According to the type of the metric map model created by the
+   visual SLAM system, visual SLAM can be classified into three types:
+   sparse visual SLAM, semi-dense visual SLAM, and dense visual SLAM. The
+   landmark achievements and research progress of visual SLAM are reviewed
+   in this paper, and its current problems and possible future developments
+   are discussed. Copyright © 2020 CAAI Transactions on Intelligent
+   Systems. All rights reserved.
+ZR 0
+ZS 0
+TC 4
+ZB 0
+Z8 16
+ZA 0
+Z9 21
+SN 1673-4785
+DA 2020-01-01
+UT INSPEC:26011949
+ER
+
+PT J
+AU Quan Meixiang
+   Piao Songhao
+   Li Guo
+Z2 权美香
+   朴松昊
+   李国
+TI An overview of visual SLAM
+Z1 视觉SLAM综述
+Z3 智能系统学报
+SO CAAI Transactions on Intelligent Systems
+VL 11
+IS 6
+BP 768
+EP 776
+AR 1673-4785(2016)11:6<768:SJSZS>2.0.TX;2-8
+DT Review
+PD 2016
+PY 2016
+AB Visual SLAM refers to simultaneously localizing itself and
+   reconstructing the environment map using cameras as the only external
+   sensor. The quality of the map created by SLAM plays a decisive role in
+   the performance of the subsequent automatic localization, path planning,
+   and obstacle avoidance. This paper introduced the feature-based visual
+   SLAM and direct visual SLAM methods; the major symbolic achievement of
+   visual SLAM; the main research laboratory of SLAM; and the method of
+   SIFT,SURF,and ORB feature detection and matching,key frame selection. In
+   addition, this paper summarized the loop closure detection and map
+   optimization that removed the accumulated error. In the end,the
+   development tendency and research highlights of SLAM were discussed and
+   the advantages and disadvantages of monocular SLAM,binocular SLAM,and
+   RGB_D SLAM were analyzed.
+Z4 视觉SLAM指的是相机作为唯一的外部传感器,在进行自身定位的同时创建环境地图。SLAM创建的地图的好坏对之后自主的定位、路径规划以及壁障的性能起
+   到一个决定性的作用。本文对基于特征的视觉SLAM方法和直接的SLAM方法,视觉SLAM的主要标志性成果,SLAM的主要研究实验室进行了介绍,并介
+   绍了SIFT,SURF,ORB特征的检测与匹配,关键帧选择方法,并对消除累积误差的闭环检测及地图优化的方法进行了总结。最后,对视觉SLAM的主要
+   发展趋势及研究热点进行了讨论,并对单目视觉SLAM,双目视觉SLAM,RGB_D SLAM进行了优缺点分析。
+Z8 47
+ZB 1
+TC 25
+ZA 0
+ZS 0
+ZR 0
+Z9 71
+SN 1673-4785
+DA 2017-03-30
+UT CSCD:5895778
+ER
+
+PT J
+AU Liu Xin
+   Wang Zhong
+   Qin Mingxing
+Z2 刘鑫
+   王忠
+   秦明星
+TI Research Progress of Multi-Robot Collaborative SLAM Technology
+Z1 多机器人协同SLAM技术研究进展
+Z3 计算机工程
+SO Computer Engineering
+VL 48
+IS 5
+BP 1
+EP 10
+AR 1000-3428(2022)48:5<1:DJQRXT>2.0.TX;2-F
+DT Review
+PD 2022
+PY 2022
+AB Because of the limitations of single-robot Simultaneous Localization and
+   Mapping(SLAM)technology in practical applications,multi-robot
+   collaborative SLAM technology has received extensive attention from
+   researchers with its strong flexibility and robustness,and has great
+   application prospects in agricultural production,environmental
+   monitoring,maritime search and rescue,and other fields.Multi-robot
+   collaborative SLAM is the core of multi-robot collaborative work,and it
+   is the key to obtaining timely situational awareness information in a
+   large-scale complex environment,which enables each robot to co-locate
+   and build a workspace map when working together.Multi-robot
+   collaborative SLAM is mainly implemented based on single-robot SLAM
+   algorithm,multi-robot system architecture,map fusion and other
+   technologies.Combined with the development history of multi-robot
+   collaborative SLAM,this study compares and analyzes the current
+   mainstream multi-robot collaborative SLAM algorithms.From the sensor,the
+   multi-robot collaborative SLAM is divided into three categories:laser
+   collaborative SLAM,vision collaborative SLAM and laser vision fusion
+   collaborative SLAM,and the architecture selection,multi-machine
+   communication,relative pose,map fusion and post-processing of
+   multi-robot collaborative SLAM are discussed.Simultaneously,it is
+   pointed out that the collaborative SLAM of heterogeneous robots and
+   semantic SLAM based on deep learning is the future development trend of
+   multi-robot collaborative SLAM.
+Z4 由于单机器人同步定位与建图(SLAM)技术在实际应用中的局限性,多机器人协同SLAM技术以较强的灵活性和鲁棒性受到研究人员的广泛关注,并且在农业
+   生产、环境监测、海上搜救等领域具有巨大应用前景。多机器人协同SLAM是多机器人协同工作的核心及大范围复杂环境内及时获得场景感知信息的关键,能使多
+   个机器人在协同工作时共同定位并构建任务空间地图,主要基于单机器人SLAM算法、多机器人系统架构、地图融合等技术实现。结合多机器人协同SLAM的发
+   展历程,对比分析当前主流的多机器人协同SLAM算法。从传感器的角度,将多机器人协同SLAM分为激光协同SLAM、视觉协同SLAM以及激光视觉融合
+   协同SLAM三类,并对多机器人协同SLAM的架构选择、多机通信、相对位姿、地图融合和后端优化问题进行讨论,同时指出异构机器人协同、基于深度学习的
+   语义SLAM是多机器人协同SLAM的未来发展趋势。
+ZB 0
+ZS 0
+ZA 0
+Z8 7
+TC 3
+ZR 0
+Z9 9
+SN 1000-3428
+DA 2022-06-24
+UT CSCD:7190888
+ER
+
+PT J
+AU Tian Ye
+   Chen Hongwei
+   Wang Fasheng
+   Chen Xingwen
+Z2 田野
+   陈宏巍
+   王法胜
+   陈兴文
+TI Overview of SLAM Algorithms for Mobile Robots
+Z1 室内移动机器人的SLAM算法综述
+Z3 计算机科学
+SO Computer Science
+VL 48
+IS 9
+BP 223
+EP 234
+AR 1002-137X(2021)48:9<223:SNYDJQ>2.0.TX;2-W
+DT Review
+PD 2021
+PY 2021
+AB As a localization and map construction method,SLAM(Simultaneous
+   Localization and Mapping) is widely used in the field of robots.SLAM
+   algorithm enables the robot to perceive environmental information and
+   establish environmental map through sensors carried by the robot itself
+   in an unfamiliar environment,and calculate its own posture.In this
+   way,the robot can move in an unknown environment.With the in-depth study
+   of SLAM,the research results in the field of SLAM have been very
+   rich.However,the discussion on indoor SLAM is not comprehensive
+   enough.Through the summary and comparison of the existing development
+   results of the SLAM method,a comprehensive statement is shown.In this
+   paper,the technical status of SLAM and the classification problem of
+   SLAM under different sensors in indoor scenes are firstly
+   introduced.Secondly,the classic framework of SLAM is
+   revealed.Thirdly,the principles of SLAM algorithms with different
+   sensors are described according to the different types of related
+   sensors.Fourthly,the limitations of the traditional indoor SLAM
+   algorithms are discussed and two research directions-SLAM based on
+   multi-sensor fusion technology and SLAM based on deep learning
+   technology are led out.Finally,the future development trend and
+   application field of SLAM are suggested.
+Z4 SLAM(Simultaneous Localization and
+   Mapping),即同时定位与地图构建,目前被广泛应用于机器人领域。SLAM算法使得机器人处于陌生环境时,能够通过自身搭载的传感器来感知环境信息
+   并建立环境地图,并完成对自身位姿的计算,从而能够在未知环境中进行移动。随着研究者们对SLAM问题的深入研究,SLAM领域相关成果已非常丰富,但是
+   有关室内场景SLAM的论述还不够系统。通过对现有的关于SLAM算法发展成果的总结和对比,对室内SLAM进行了综合性的阐述。首先介绍了SLAM的技
+   术现状和室内场景SLAM在不同传感器下的分类问题;其次介绍了SLAM的经典框架;然后根据相关传感器种类的不同,简要介绍了不同传感器下常见的SLA
+   M算法的原理,同时讨论了传统室内SLAM算法中存在的诸多局限性问题,引出了基于多传感器融合技术的SLAM和基于深度学习技术的SLAM两个研究方向
+   ;最后介绍了SLAM的未来发展趋势和应用领域。
+TC 7
+ZR 0
+ZB 0
+Z8 23
+ZS 0
+ZA 0
+Z9 33
+SN 1002-137X
+DA 2021-11-26
+UT CSCD:7048298
+ER
+
+PT J
+AU Peng, Jiansheng
+   Chen, Dunhua
+   Yang, Qing
+   Yang, Chengjun
+   Xu, Yong
+   Qin, Yong
+TI Visual SLAM Based on Object Detection Network: A Review br
+SO CMC-COMPUTERS MATERIALS & CONTINUA
+VL 77
+IS 3
+BP 3209
+EP 3236
+DI 10.32604/cmc.2023.041898
+DT Review
+PD 2023
+PY 2023
+AB Visual simultaneous localization and mapping (SLAM) is crucial in
+   robotics and autonomous driving. However, traditional visual SLAM faces
+   challenges in dynamic environments. To address this issue, researchers
+   have proposed semantic SLAM, which combines object detection, semantic
+   segmentation, instance segmentation, and visual SLAM. Despite the
+   growing body of literature on semantic SLAM, there is currently a lack
+   of comprehensive research on the integration of object detection and
+   visual SLAM. Therefore, this study aims to gather information from
+   multiple databases and review relevant literature using specific
+   keywords. It focuses on visual SLAM based on object detection, covering
+   different aspects. Firstly, it discusses the current research status and
+   challenges in this field, highlighting methods for incorporating
+   semantic information from object detection networks into mileage
+   measurement, closed-loop detection, and map construction. It also
+   compares the characteristics and performance of various visual SLAM
+   object detection algorithms. Lastly, it provides an outlook on future
+   research directions and emerging trends in visual SLAM. Research has
+   shown that visual SLAM based on object detection has significant
+   improvements compared to traditional SLAM in dynamic point removal, data
+   association, point cloud segmentation, and other technologies. It can
+   improve the robustness and accuracy of the entire SLAM system and can
+   run in real time. With the continuous optimization of algorithms and the
+   improvement of hardware level, object visual SLAM has great potential
+   for development.
+Z8 1
+TC 10
+ZS 0
+ZB 1
+ZA 0
+ZR 0
+Z9 12
+SN 1546-2218
+EI 1546-2226
+DA 2024-03-09
+UT WOS:001156830100026
+ER
+
+PT J
+AU Zhang, Yongjun
+   Shi, Pengcheng
+   Li, Jiayuan
+TI 3D LiDAR SLAM: A survey
+SO PHOTOGRAMMETRIC RECORD
+VL 39
+IS 186
+BP 457
+EP 517
+DI 10.1111/phor.12497
+EA MAY 2024
+DT Review
+PD JUN 2024
+PY 2024
+AB Simultaneous localization and mapping (SLAM) is a very challenging yet
+   fundamental problem in the field of robotics and photogrammetry, and it
+   is also a prerequisite for intelligent perception of unmanned systems.
+   In recent years, 3D LiDAR SLAM technology has made remarkable progress.
+   However, to the best of our knowledge, almost all existing surveys focus
+   on visual SLAM methods. To bridge the gap, this paper provides a
+   comprehensive review that summarizes the scientific connotation, key
+   difficulties, research status, and future trends of 3D LiDAR SLAM,
+   aiming to give readers a better understanding of LiDAR SLAM technology,
+   thereby inspiring future research. Specifically, it summarizes the
+   contents and characteristics of the main steps of LiDAR SLAM, introduces
+   the key difficulties it faces, and gives the relationship with existing
+   reviews; it provides an overview of current research hotspots, including
+   LiDAR-only methods and multi-sensor fusion methods, and gives milestone
+   algorithms and open-source tools in each category; it summarizes common
+   datasets, evaluation metrics and representative commercial SLAM
+   solutions, and provides the evaluation results of mainstream methods on
+   public datasets; it looks forward to the development trend of LiDAR
+   SLAM, and considers the preliminary ideas of multi-modal SLAM, event
+   SLAM, and quantum SLAM.
+RI Shi, Pengcheng/AGJ-2902-2022; Li, Jiayuan/HGV-2890-2022; 张, 永军/HCH-7076-2022; Zhang, Yongjun/HCH-7076-2022
+OI Shi, Pengcheng/0000-0003-2504-9890; 张, 永军/0000-0001-9845-4251; 
+ZS 0
+TC 63
+ZB 3
+Z8 0
+ZA 0
+ZR 0
+Z9 65
+SN 0031-868X
+EI 1477-9730
+DA 2024-05-22
+UT WOS:001220849100001
+ER
+
+PT J
+AU Zeng Qinghua
+   Luo Yixue
+   Sun Kecheng
+   Li Yineng
+   Liu Jianye
+Z2 曾庆化
+   罗怡雪
+   孙克诚
+   李一能
+   刘建业
+TI Review on SLAM Technology Development for Vision and its Fusion of
+   Inertial Information
+Z1 视觉及其融合惯性的SLAM技术发展综述
+Z3 南京航空航天大学学报
+SO Journal of Nanjing University of Aeronautics and Astronautics
+VL 54
+IS 6
+BP 1007
+EP 1020
+AR 1005-2615(2022)54:6<1007:SJJQRH>2.0.TX;2-B
+DT Review
+PD 2022
+PY 2022
+AB Visual simultaneous localization and mapping(SLAM) technology has become
+   one of the important navigation methods in the field of navigation and
+   positioning. In order to improve the comprehensive performance of visual
+   SLAM in all-weather and multi-scene environments,the visual SLAM
+   technology integrating various information has been developed rapidly.
+   This paper systematically reviews the research results of visual SLAM in
+   recent years. First,the key links of front-end odometry,back-end
+   optimization, loop closure detection and map construction in visual and
+   visual/inertial SLAM are summarized. Second,in the analysis of pure
+   visual SLAM technology,the two main types of visual SLAM methods based
+   on traditional geometric transformation and modern deep learning are
+   discussed,and related representative visual SLAM technologies are sorted
+   out. Third,based on the detailed description of the multi-information
+   fusion SLAM method of visual/inertial combined navigation,the progress
+   of SLAM navigation technology based on heterogeneous image vision and
+   its combination with inertial sensor in recent years is analyzed.
+   Finally,the future development direction of visual SLAM is prospected.
+Z4 当前视觉同时定位与建图(Simultaneous localization and
+   mapping,SLAM)技术已经成为导航定位领域重要的导航方式之一。为提升视觉SLAM全天候多场景的综合性能,融合多种信息的视觉SLAM技术得
+   到了快速发展。本文系统综述了近年国内外视觉SLAM的研究成果。首先归纳整理了视觉及视觉/惯性SLAM中的前端里程计、后端优化、回环检测和地图构建
+   关键环节。在纯视觉SLAM技术分析方面,围绕传统基于几何变换和现代基于深度学习的两大类视觉SLAM方法开展讨论,并梳理了相关具有代表性的视觉SL
+   AM技术。在详细阐述视觉/惯性组合导航的多信息融合SLAM方法基础上,分析了近年基于异源图像的视觉及其与惯性组合的SLAM导航技术进展。最后对视
+   觉SLAM的未来发展方向进行了针对性展望。
+ZR 0
+ZB 0
+ZS 0
+TC 3
+Z8 0
+ZA 0
+Z9 3
+SN 1005-2615
+DA 2023-03-03
+UT CSCD:7337579
+ER
+
+PT J
+AU Zhao Yang
+   Liu Guoliang
+   Tian Guohui
+   Luo Yong
+   Wang Ziren
+   Zhang Wei
+   Li Junwei
+Z2 赵洋
+   刘国良
+   田国会
+   罗勇
+   王梓任
+   张威
+   李军伟
+TI A Survey of Visual SLAM Based on Deep Learning
+Z1 基于深度学习的视觉SLAM 综述
+Z3 机器人
+SO Robot
+VL 39
+IS 6
+BP 889
+EP 896
+AR 1002-0446(2017)39:6<889:JYSDXX>2.0.TX;2-C
+DT Review
+PD 2017
+PY 2017
+AB Latest research progresses of deep learning techniques applied to SLAM
+   (simultaneous localization and mapping) are summarized. In addition, the
+   prominent achievements on inter-frame motion estimation, loop closure
+   detection and semantic SLAM incorporated with deep learning are
+   introduced. Furthermore, the deep learning based SLAM is compared with
+   the traditional ones in detail. Finally, the future research directions
+   of advanced SLAM based on deep learning are discussed.
+Z4 综述了深度学习技术应用到同步定位与地图创建(SLAM)领域的最新研究进展,重点介绍和总结了深度学习与帧间估计、闭环检测和语义SLAM结合的突出研
+   究成果,并对传统SLAM算法与基于深度学习的 SLAM算法做了深入的对比研究.最后,展望了未来基于深度学习的SLAM研究发展方向.
+ZB 0
+ZR 0
+ZS 0
+TC 17
+Z8 40
+ZA 0
+Z9 56
+SN 1002-0446
+DA 2018-03-08
+UT CSCD:6124548
+ER
+
+PT J
+AU Sheng, Xingdong
+   Mao, Shijie
+   Yan, Yichao
+   Yang, Xiaokang
+TI Review on SLAM algorithms for Augmented Reality
+SO DISPLAYS
+VL 84
+AR 102806
+DI 10.1016/j.displa.2024.102806
+EA AUG 2024
+DT Review
+PD SEP 2024
+PY 2024
+AB Augmented Reality (AR) has gained significant attention in recent years
+   as a technology that enhances the user's perception and interaction with
+   the real world by overlaying virtual objects. Simultaneous Localization
+   and Mapping (SLAM) algorithm plays a crucial role in enabling AR
+   applications by allowing the device to understand its position and
+   orientation in the real world while mapping the environment. This paper
+   first summarizes AR products and SLAM algorithms in recent years, and
+   presents a comprehensive overview of SLAM algorithms including
+   feature-based method, direct method, and deep learning-based method,
+   highlighting their advantages and limitations. Then provides an in-depth
+   exploration of classical SLAM algorithms for AR, with a focus on visual
+   SLAM and visual-inertial SLAM. Lastly, sensor configuration, datasets,
+   and performance evaluation for AR SLAM are also discussed. The review
+   concludes with a summary of the current state of SLAM algorithms for AR
+   and provides insights into future directions for research and
+   development in this field. Overall, this review serves as a valuable
+   resource for researchers and engineers who are interested in
+   understanding the advancements and challenges in SLAM algorithms for AR.
+RI Yan, Yichao/ADT-5511-2022; Yang, Xiaokang/C-6137-2009; Sheng, Xingdong/
+OI Sheng, Xingdong/0009-0003-9980-1392
+TC 22
+ZR 0
+ZA 0
+ZB 1
+ZS 0
+Z8 2
+Z9 25
+SN 0141-9382
+EI 1872-7387
+DA 2024-08-17
+UT WOS:001289703500001
+ER
+
+PT J
+AU Ma Zhiyan
+   Shao Changsong
+   Yang Guangyou
+   Li Hui
+Z2 马志艳
+   邵长松
+   杨光友
+   李辉
+TI Research Progress of SLAM Technology
+Z1 同步定位与建图技术研究进展
+Z3 电光与控制
+SO Electronics Optics & Control
+VL 30
+IS 3
+BP 78
+EP 85,106
+AR 1671-637X(2023)30:3<78:TBDWYJ>2.0.TX;2-F
+DT Review
+PD 2023
+PY 2023
+AB Simultaneous Localization and Mapping (SLAM) technology is the main
+   technical support of autonomous mobile robot and has become a research
+   hotspot today. The development history and main sensors of SLAM
+   technology are introduced, then the SLAM technology based on vision,
+   lidar and multi-sensor fusion is sorted out, and the common SLAM
+   algorithms are summarized. The advantages and disadvantages of each
+   implementation scheme are compared and analyzed. Finally, the technical
+   problems and development trends of SLAM are discussed.
+Z4 同步定位与建图(SLAM)技术是自主移动机器人的主要技术支撑,成为当今的研究热点。介绍了SLAM技术的发展历程及主要传感器,梳理了基于视觉、激光
+   雷达以及多传感器融合的SLAM技术,并对常见的SLAM算法进行归纳总结,对比分析各实现方案的优缺点。最后探讨了SLAM的技术难题和发展趋势。
+ZB 0
+Z8 4
+ZS 0
+ZA 0
+TC 4
+ZR 0
+Z9 8
+SN 1671-637X
+DA 2023-07-21
+UT CSCD:7448069
+ER
+
+PT J
+AU Dai, Yong
+   Wu, Jiaxin
+   Wang, Duo
+TI A Review of Common Techniques for Visual Simultaneous Localization and
+   Mapping
+SO JOURNAL OF ROBOTICS
+VL 2023
+AR 8872822
+DI 10.1155/2023/8872822
+DT Review
+PD FEB 17 2023
+PY 2023
+AB Mobile robots are widely used in medicine, agriculture, home furnishing,
+   and industry. Simultaneous localization and mapping (SLAM) is the
+   working basis of mobile robots, so it is extremely necessary and
+   meaningful for making researches on SLAM technology. SLAM technology
+   involves robot mechanism kinematics, logic, mathematics, perceptual
+   detection, and other fields. However, it faces the problem of
+   classifying the technical content, which leads to diverse technical
+   frameworks of SLAM. Among all sorts of SLAM, visual SLAM (V-SLAM) has
+   become the key academic research due to its advantages of low price,
+   easy installation, and simple algorithm model. Firstly, we illustrate
+   the superiority of V-SLAM by comparing it with other localization
+   techniques. Secondly, we sort out some open-source V-SLAM algorithms and
+   compare their real-time performance, robustness, and innovation. Then,
+   we analyze the frameworks, mathematical models, and related basic
+   theoretical knowledge of V-SLAM. Meanwhile, we review the related works
+   from four aspects: visual odometry, back-end optimization, loop closure
+   detection, and mapping. Finally, we prospect the future development
+   trend and make a foundation for researchers to expand works in the
+   future. All in all, this paper classifies each module of V-SLAM in
+   detail and provides better readability to readers. This is undoubtedly
+   the most comprehensive review of V-SLAM recently.
+RI Dai, Yong/T-6561-2019
+OI Dai, Yong/0000-0003-1804-1778
+ZS 0
+ZA 0
+ZR 0
+TC 12
+Z8 0
+ZB 0
+Z9 15
+SN 1687-9600
+EI 1687-9619
+DA 2023-03-20
+UT WOS:000939575300001
+ER
+
+PT J
+AU Wu Fan
+   Zong Yantao
+   Tang Xiaqing
+Z2 吴凡
+   宗艳桃
+   汤霞清
+TI Research status and prospect of vision SLAM
+Z1 视觉SLAM的研究现状与展望
+Z3 计算机应用研究
+SO Application Research of Computers
+VL 37
+IS 8
+BP 2248
+EP 2254
+AR 1001-3695(2020)37:8<2248:SJSDYJ>2.0.TX;2-V
+DT Review
+PD 2020
+PY 2020
+AB Aiming at the problem of autonomous localization and environmental
+   reconstruction,SLAM based on visual sensor has become a hot research
+   topic at this stage.In order to deeply analyze the current situation of
+   visual SLAM,this paper summarized the related algorithms and
+   results.Firstly,it briefly summarized the concept,characteristics and
+   research significance of visual SLAM.Then,it analyzed the visual
+   odometry algorithm in depth,and described the classical visual odometry
+   algorithms in detail,which included feature-based method,optical
+   flow-based method and direct method,and introduced the landmark
+   achievements of classical visual SLAM algorithm.Secondly,this paper
+   introduced the research progress visual SLAM based on deep learning
+   according to supervised learning and unsupervised learning,and
+   summarized the algorithms.In addition,it analyzed the integration of
+   visual SLAM and inertial navigation.Finally,it proposed the future
+   development trend of visual SLAM.
+Z4 针对自主定位与环境构建问题,基于视觉传感器的同时定位与地图构建(SLAM)成为现阶段研究的热点,为深入分析视觉SLAM的现状,综述其相关算法与成
+   果。首先简要概述了视觉SLAM的概念、特点与研究意义;然后深入分析帧间估计算法,详细描述经典的帧间估计方法,其中包含基于特征点的方法、基于光流的
+   方法和直接法,并介绍了经典视觉SLAM算法的标志性成果;之后按照有监督学习与无监督学习两种方式介绍深度学习在视觉SLAM中的研究进展,并对算法进
+   行了归纳总结;此外分析了视觉SLAM和惯性导航的融合;最后展望了视觉SLAM的未来发展趋势。
+ZB 0
+TC 0
+ZA 0
+Z8 10
+ZR 0
+ZS 0
+Z9 10
+SN 1001-3695
+DA 2020-11-30
+UT CSCD:6794580
+ER
+
+PT J
+AU Yan, Yixin
+   Li, Jinling
+   Liu, Qiuyang
+   Lv, Siqian
+   Wu, Qing
+TI RGB-D SLAM: A Review of Methods and Performance Trade-Offs for Different
+   Requirements
+SO SENSORS
+VL 26
+IS 11
+AR 3513
+DI 10.3390/s26113513
+EA JUN 2026
+DT Review
+PD JUN 2 2026
+PY 2026
+AB The RGB-D (Red, Green, Blue plus Depth) camera is a widely used onboard
+   sensor for Simultaneous Localization and Mapping (SLAM), as it captures
+   RGB images and depth information simultaneously. This capability has
+   made RGB-D SLAM a topic of broad research interest. We present a
+   comprehensive introduction to the framework of RGB-D SLAM and illustrate
+   representative approaches in each component. Furthermore, we examine the
+   conflicts among diverse performance metrics and discuss performance
+   trade-offs in cutting-edge RGB-D SLAM from a requirement perspective, as
+   achieving a SLAM system with perfect performance is challenging in the
+   present landscape. This manuscript merges theory and practice, serving
+   as a reference for the selection of RGB-D SLAM methods under various
+   practical applications and offering a structured perspective for future
+   development of RGB-D SLAM.
+ZR 0
+ZA 0
+ZS 0
+Z8 0
+TC 0
+ZB 0
+Z9 0
+EI 1424-8220
+DA 2026-06-16
+UT WOS:001790313300001
+PM 42281027
+ER
+
+PT J
+AU Di Kaichang
+   Wan Wenhui
+   Zhao Hongying
+   Liu Zhaoqin
+   Wang Runzhi
+   Zhang Feizhou
+Z2 邸凯昌
+   万文辉
+   赵红颖
+   刘召芹
+   王润之
+   张飞舟
+TI Progress and Applications of Visual SLAM
+Z1 视觉SLAM技术的进展与应用
+Z3 测绘学报
+SO Acta Geodetica et Cartographica Sinica
+VL 47
+IS 6
+BP 770
+EP 779
+AR 1001-1595(2018)47:6<770:SJSJSD>2.0.TX;2-F
+DT Review
+PD 2018
+PY 2018
+AB Visual SLAM provides mapping and self-localization results of a robot in
+   an unknown environment based on visual sensor,which has the advantages
+   of small volume,low power consumption,and richness of information
+   acquisition.Visual SLAM is critical and significant in supporting of
+   robotsautomated and intelligent applications.This paper presents the key
+   techniques of visual SLAM,summarizes the current status of visual SLAM
+   research,and analyzes the new trends of visual SLAM research and
+   development.Finally,status and prospect of visual SLAM application in
+   restricted environments,such as deep space,indoor scene and so on,are
+   discussed.
+Z4 视觉SLAM技术依靠体积小、功耗低、信息获取丰富的视觉传感器,为未知环境下的机器人提供环境地图及自身在地图中的定位结果,对机器人自动化、智能化应
+   用有着重要意义。本文介绍了视觉SLAM方法的关键技术,总结了目前视觉SLAM的研究现状,分析了当前视觉SLAM研究的主要趋势,最后讨论了视觉SL
+   AM技术在深空、室内等受限环境下的应用现状与前景。
+OI 万, 文辉/0000-0003-4194-7105
+ZB 0
+ZS 0
+Z8 46
+TC 14
+ZR 0
+ZA 0
+Z9 59
+SN 1001-1595
+DA 2018-09-03
+UT CSCD:6262218
+ER
+
+PT J
+AU Jia, Guanwei
+   Li, Xiaoying
+   Zhang, Dongming
+   Xu, Weiqing
+   Lv, Haojie
+   Shi, Yan
+   Cai, Maolin
+TI Visual-SLAM Classical Framework and Key Techniques: A Review
+SO SENSORS
+VL 22
+IS 12
+AR 4582
+DI 10.3390/s22124582
+DT Review
+PD JUN 2022
+PY 2022
+AB With the significant increase in demand for artificial intelligence,
+   environmental map reconstruction has become a research hotspot for
+   obstacle avoidance navigation, unmanned operations, and virtual reality.
+   The quality of the map plays a vital role in positioning, path planning,
+   and obstacle avoidance. This review starts with the development of SLAM
+   (Simultaneous Localization and Mapping) and proceeds to a review of
+   V-SLAM (Visual-SLAM) from its proposal to the present, with a summary of
+   its historical milestones. In this context, the five parts of the
+   classic V-SLAM framework-visual sensor, visual odometer, backend
+   optimization, loop detection, and mapping-are explained separately.
+   Meanwhile, the details of the latest methods are shown; VI-SLAM (Visual
+   inertial SLAM) is reviewed and extended. The four critical techniques of
+   V-SLAM and its technical difficulties are summarized as feature
+   detection and matching, selection of keyframes, uncertainty technology,
+   and expression of maps. Finally, the development direction and needs of
+   the V-SLAM field are proposed.
+RI Cai, Maolin/; Li, Xiaoying/PTF-7985-2026
+OI Cai, Maolin/0000-0001-5633-6951; 
+Z8 6
+ZS 0
+ZR 0
+ZA 0
+TC 44
+ZB 0
+Z9 55
+EI 1424-8220
+DA 2022-07-06
+UT WOS:000817365700001
+PM 35746363
+ER
+
+PT J
+AU Jakopec, Antun
+   Redovnikovic, Loris
+   Barkovic, Duro
+   Zrinjski, Mladen
+TI SLAM and Geodesy
+SO GEODETSKI LIST
+VL 77
+IS 3
+BP 235
+EP 271
+DT Review
+PD SEP 2023
+PY 2023
+AB Simultaneous Localization and Mapping (SLAM) is a technique in robotics,
+   mainly used in mobile robots. The fundamental task of SLAM is to in-
+   teract with the environment through various sensors on a robot or other
+   platform, while simultaneously determining the position and generating a
+   cartographic representation, i.e., a model of the observed space. Since
+   its initial introduction in 1986, SLAM has become a major topic in the
+   world of robotics, and it is fair to say that not a day goes by without
+   something being reported about it. Beyond robotics, experts from
+   different fields also use SLAM, mainly for two different purposes,
+   depending on what they are interested in, whether it is generating a
+   model of the observed space or determining the position of robots and
+   other plat- forms. Over time, various forms of SLAM have emerged,
+   including Extended Kal- man Filter SLAM, Particle Filter based SLAM, and
+   Graph -Based SLAM. Several studies have shown that Graph -Based SLAM
+   consistently produces better results. Successful implementations of SLAM
+   depend on several factors, with the choice of appropriate sensors and
+   the type of the environment being of paramount im- portance. The goal of
+   this paper is to provide a brief insight into the definition of SLAM,
+   its types, advantages and limitations, practical implementations, and to
+   highlight the close connection between SLAM and geodesy.
+RI Barković, Đuro/GYJ-6240-2022; Zrinjski, Mladen/AFI-8960-2022; Redovniković, Loris/G-9041-2019
+OI Redovniković, Loris/0000-0002-3244-1009
+ZS 0
+TC 0
+ZR 0
+ZB 0
+ZA 0
+Z8 0
+Z9 0
+SN 0016-710X
+EI 1849-0611
+DA 2024-03-13
+UT WOS:001171847500010
+ER
+
+PT J
+AU Shan Wang
+   Guedes Soares, C.
+TI Review of ship slamming loads and responses
+SO Journal of Marine Science and Application
+VL 16
+IS 4
+BP 427
+EP 45
+DI 10.1007/s11804-017-1437-3
+DT Journal Paper
+PD Dec. 2017
+PY 2017
+AB The paper presents an overview of studies of slamming on ship
+   structures. This work focuses on the hull slamming, which is one of the
+   most important types of slamming problems to be considered in the ship
+   design process and the assessment of the ship safety. There are three
+   main research aspects related to the hull slamming phenomenon, a) where
+   and how often a slamming event occurs, b) slamming load prediction and
+   c) structural response due to slamming loads. The approaches used in
+   each aspect are reviewed and commented, together with the presentation
+   of some typical results. The methodology, which combines the seakeeping
+   analysis and slamming load prediction, is discussed for the global
+   analysis of the hull slamming of a ship in waves. Some physical
+   phenomena during the slamming event are discussed also. Recommendations
+   for the future research and developments are made.
+RI Soares, Carlos/AAW-7684-2020; Wang, Shan/N-4726-2016
+OI Wang, Shan/0000-0002-6990-8071
+Z8 8
+ZA 0
+ZR 0
+ZS 0
+TC 89
+ZB 0
+Z9 95
+SN 1671-9433
+DA 2018-05-17
+UT INSPEC:17712736
+ER
+
+PT J
+AU Sun, Yifang
+   Zhang, Dapeng
+   Wu, Zongduo
+   Yu, Yiquan
+TI A Review of Experimental and Numerical Research on the Slamming Problem
+   of High-Performance Vessels
+SO JOURNAL OF MARINE SCIENCE AND ENGINEERING
+VL 13
+IS 7
+AR 1310
+DI 10.3390/jmse13071310
+DT Review
+PD JUL 6 2025
+PY 2025
+AB Slamming load is characterized by a high peak and short duration. Severe
+   slamming phenomena are extremely detrimental to the navigation safety of
+   high-speed vessels, thereby constraining the development and application
+   of high-performance ships. Studies on slamming mechanisms, load
+   distribution, prediction, and mitigation methods are particularly
+   essential. This paper provides a comprehensive review of the
+   theoretical, numerical, and experimental research progress on
+   water-entry slamming for high-performance ships. First, the theoretical
+   foundations and numerical simulation methods of slamming are elaborated.
+   Then, existing research findings are summarized from two perspectives:
+   segmented water entry and full-scale wave loads. Finally, unresolved
+   issues and future research directions are identified. The aim is to
+   offer valuable insights for further advancements in high-performance
+   ship slamming studies.
+OI Zhang, Dapeng/0000-0002-9525-5553; Wu, Zongduo/0000-0002-3030-4211
+ZR 0
+ZS 0
+ZB 0
+Z8 0
+TC 2
+ZA 0
+Z9 2
+EI 2077-1312
+DA 2025-07-31
+UT WOS:001535481800001
+ER
+
+PT J
+AU Yan, Shuling
+   Grosshans, Joerg
+TI Localization and translation control of slam in Drosophila
+   cellularization
+SO FLY
+VL 12
+IS 3-4
+BP 191
+EP 198
+DI 10.1080/19336934.2018.1520574
+DT Review
+PD 2018
+PY 2018
+AB In this extra view, we comment on our recent work concerning the mRNA
+   localization of the gene slow as molasses (slam). slam is a gene
+   essential for the polarized invagination of the plasma membrane and
+   separation of basal and lateral cortical domains during cellularization
+   as well as for germ cell migration in later embryogenesis. We have
+   demonstrated an intimate relationship between slam RNA and its encoded
+   protein. Slam RNA co-localizes and forms a complex with its encoded
+   protein. Slam mRNA localization not only is required for reaching full
+   levels of functional Slam protein but also depends on Slam protein. The
+   translation of slam mRNA is subject to tight spatio-temporal regulation
+   leading to a rapid accumulation of Slam protein and zygotic slam RNA at
+   the furrow canal. In this extra view, we first discuss the mechanism
+   controlling localization and translation of slam RNA. In addition, we
+   document in detail the maternal and zygotic expression of slam RNA and
+   protein and provide data for a function in membrane stabilization.
+   Furthermore, we mapped the region of Slam protein mediating cortical
+   localization in cultured cells.
+OI Großhans, Jörg/0000-0003-1114-9233
+Z8 0
+ZA 0
+ZR 0
+TC 2
+ZB 2
+ZS 0
+Z9 2
+SN 1933-6934
+EI 1933-6942
+DA 2019-03-28
+UT WOS:000461574700005
+PM 30211628
+ER
+
+PT J
+AU LIU Minggin
+   ZHANG Xiaoguang
+   XU Guiyun
+   LI Zongzhou
+TI Review of Development of Single Robot SLAM Technology and Related
+   Mainstream Technology
+SO Computer Engineering and Applications
+VL 56
+IS 18
+BP 25
+EP 35
+DT Journal Paper
+PD 15 Sept. 2020
+PY 2020
+AB Starting from the main input sensor signals, the current single robot
+   SLAM technology is divided into two categories based on distance sensors
+   and vision sensors. The development history of these two types of SLAM
+   technologies is analyzed from the origin, development, latest technology
+   and application. The research framework of the existing mainstream
+   technologies is summarized. This paper introduces the research contents
+   of the mainstream technologies based on distance sensors EKFSLAM,
+   PFSLAM, Fast SLAM, and the research contents of the mainstream
+   technology feature methods, direct methods, and RGB-D SLAM based on
+   visual sensors. The advantages and disadvantages of each technology and
+   the suitable scenarios are reviewed. The key technologies of visual SLAM
+   are analyzed, such as visual odometer, loop detection, and map
+   optimization, and the future development of SLAM technology is
+   predicted.
+ZB 0
+ZR 0
+Z8 5
+ZS 0
+TC 4
+ZA 0
+Z9 8
+SN 1002-8331
+DA 2021-08-13
+UT INSPEC:20790724
+ER
+
+PT J
+AU Wang, Xiaotian
+   Fan, Xinnan
+   Shi, Pengfei
+   Ni, Jianjun
+   Zhou, Zhongkai
+TI An Overview of Key SLAM Technologies for Underwater Scenes
+SO REMOTE SENSING
+VL 15
+IS 10
+AR 2496
+DI 10.3390/rs15102496
+DT Review
+PD MAY 9 2023
+PY 2023
+AB Autonomous localization and navigation, as an essential research area in
+   robotics, has a broad scope of applications in various scenarios. To
+   widen the utilization environment and augment domain expertise,
+   simultaneous localization and mapping (SLAM) in underwater environments
+   has recently become a popular topic for researchers. This paper examines
+   the key SLAM technologies for underwater vehicles and provides an
+   in-depth discussion on the research background, existing methods,
+   challenges, application domains, and future trends of underwater SLAM.
+   It is not only a comprehensive literature review on underwater SLAM, but
+   also a systematic introduction to the theoretical framework of
+   underwater SLAM. The aim of this paper is to assist researchers in
+   gaining a better understanding of the system structure and development
+   status of underwater SLAM, and to provide a feasible approach to tackle
+   the underwater SLAM problem.
+RI Shi, Pengfei/PWG-1074-2026; Ni, Jianjun/AFW-0120-2022; Wang, Xiaotian/
+OI Wang, Xiaotian/0000-0002-6970-2997
+ZB 2
+TC 57
+Z8 4
+ZS 0
+ZR 0
+ZA 0
+Z9 66
+EI 2072-4292
+DA 2023-06-08
+UT WOS:000996663600001
+ER
+
+PT J
+AU Gao Xingbo
+   Shi Xuhua
+   Ge Qunfeng
+   Chen Kuiye
+Z2 高兴波
+   史旭华
+   葛群峰
+   陈奎烨
+TI A Survey of Visual SLAM for Scenes with Dynamic Objects
+Z1 面向动态物体场景的视觉SLAM综述
+Z3 机器人
+SO Robot
+VL 43
+IS 6
+BP 733
+EP 750
+AR 1002-0446(2021)43:6<733:MXDTWT>2.0.TX;2-Y
+DT Review
+PD 2021
+PY 2021
+AB Visual SLAM (simultaneous localization and mapping) for scenes with
+   dynamic objects is surveyed as a current research hotspot in robot
+   navigation, automatic driving and other fields. Three research
+   directions of dynamic SLAM are classified according to the different
+   ways of handling the dynamic objects in localization and mapping,
+   including dynamic robust SLAM and static background reconstruction,
+   non-rigid dynamic object tracking and reconstruction, and moving object
+   tracking and reconstruction. The three research directions are reviewed
+   respectively, and the dynamic SLAM approaches combined with deep
+   learning are highlighted. Finally, future development directions of
+   dynamic SLAM are envisioned.
+Z4 针对当前机器人导航、自动驾驶等领域中的热点问题--面向动态物体场景的视觉SLAM(同步定位与地图构建)--进行了综述.根据动态SLAM在定位与建
+   图时对动态物体的不同处理方式,划分了3个研究方向:动态鲁棒性SLAM与静态背景重建、非刚性动态物体跟踪重建、以及移动物体跟踪与重建.对这3个研究
+   方向分别进行了综述,并重点介绍结合了深度学习的动态SLAM方法.最后,展望了动态SLAM的未来发展方向.
+ZR 0
+TC 6
+ZA 0
+ZB 0
+Z8 25
+ZS 0
+Z9 31
+SN 1002-0446
+DA 2022-01-28
+UT CSCD:7095659
+ER
+
+PT J
+AU Li Shaopeng
+   Zhang Tao
+Z2 李少朋
+   张涛
+TI A Survey of Deep Learning Application in Visual SLAM
+Z1 深度学习在视觉SLAM中应用综述
+Z3 空间控制技术与应用
+SO Aerospace Control and Application
+VL 45
+IS 2
+BP 1
+EP 10
+AR 1674-1579(2019)45:2<1:SDXXZS>2.0.TX;2-6
+DT Review
+PD 2019
+PY 2019
+AB Visual SLAM has been the hot research topic in recent years,which treats
+   visual image as processing objects. Deep learning shows the prominent
+   advantages in image processing,which makes it possible to combine the
+   visual SLAM and deep learning. The characteristics and properties of
+   traditional SLAM and SLAM based on deep learning are summarized. The
+   prominent achievements on visual odometry and loop closure detection
+   incorporated with deep learning are introduced. The future research
+   directions of advanced SLAM based on deep learning are discussed.
+Z4 视觉SLAM一直是近年来火热的研究方向,其处理对象为视觉图像;深度学习在图像处理中展现出的愈加突出的优势,使二者的广泛结合成为了可能.总结了传统
+   SLAM与基于深度学习的SLAM的特点、性质,重点介绍和总结了深度学习在视觉里程计、回环检测中的研究成果,展望了基于深度学习的视觉SLAM的研究
+   发展方向.
+ZB 0
+Z8 14
+TC 1
+ZR 0
+ZS 0
+ZA 0
+Z9 15
+SN 1674-1579
+DA 2019-07-24
+UT CSCD:6493278
+ER
+
+PT J
+AU Lua, Chong Ghee
+   Leong, William Wai Lun
+   Teo, Rodney Swee Huat
+   Lin, Feng
+   Khoo, Boo Cheong
+TI A Review on Decentralized Visual SLAM for Autonomous Mobile Robots
+SO UNMANNED SYSTEMS
+DI 10.1142/S2301385027500580
+EA JAN 2026
+DT Review; Early Access
+PY 2026
+AB This review explores the intersection of visual sensing and
+   decentralized Simultaneous Localization and Mapping (SLAM), motivating
+   the development of decentralized visual SLAM. To the best of our
+   knowledge, exclusive reviews of decentralized SLAM frameworks are
+   limited. We first discuss the motivations and technical challenges, such
+   as computational and communication scalability, that these systems
+   encounter. We then outline the mathematical formulation of the
+   collaborative SLAM problem and review recent end-to-end decentralized
+   visual SLAM systems to highlight the latest advancements. After that, we
+   break down a typical decentralized visual SLAM pipeline into key
+   modules, briefly summarizing the progress in each with greater focus on
+   decentralized elements. Following, we discuss the common evaluation
+   techniques and public datasets for the systematic assessment of such
+   systems. Last but not least, we highlight open problems and potential
+   research directions to further advance this field.
+RI Leong, Wai/AAY-2863-2020
+ZR 0
+Z8 0
+TC 0
+ZA 0
+ZB 0
+ZS 0
+Z9 0
+SN 2301-3850
+EI 2301-3869
+DA 2026-02-03
+UT WOS:001672954700001
+ER
+
+PT J
+AU Wang Kesai
+   Yao Xifan
+   Huang Yu
+   Liu Min
+   Lu Yuqian
+Z2 王柯赛
+   姚锡凡
+   黄宇
+   刘敏
+   陆玉前
+TI Review of Visual SLAM in Dynamic Environment
+Z1 动态环境下的视觉SLAM研究评述
+Z3 机器人
+SO Robot
+VL 43
+IS 6
+BP 715
+EP 732
+AR 1002-0446(2021)43:6<715:DTHJXD>2.0.TX;2-L
+DT Review
+PD 2021
+PY 2021
+AB For visual SLAM (simultaneous localization and mapping) systems in
+   dynamic environments, the harmfulness of dynamic objects in the
+   environment to the classic visual SLAM system is analyzed firstly, and
+   the existing dynamic visual SLAM systems are divided into two categories
+   according to whether the system is based on camera ego-motion or not.
+   Then, the current research status of visual SLAM in dynamic environment
+   is summarized and analyzed. Finally, the processing method and future
+   trend of visual SLAM in dynamic environment are discussed and
+   prospected.
+Z4 针对动态环境下的视觉SLAM(同时定位与地图构建)系统,首先分析了环境中动态目标对经典视觉SLAM系统的危害性,并以一种新颖的方式将当前动态视觉
+   SLAM系统分为基于相机自身运动的系统和不依赖于相机自身运动的系统两大类.随后分析总结了当前动态环境下视觉SLAM的研究进展.最后对动态环境下的
+   视觉SLAM处理手段及未来发展趋势进行讨论与展望.
+ZR 0
+ZS 0
+Z8 16
+TC 8
+ZB 0
+ZA 0
+Z9 24
+SN 1002-0446
+DA 2022-01-28
+UT CSCD:7095658
+ER
+
+PT J
+AU Debeunne, Cesar
+   Vivet, Damien
+TI A Review of Visual-LiDAR Fusion based Simultaneous Localization and
+   Mapping
+SO SENSORS
+VL 20
+IS 7
+AR 2068
+DI 10.3390/s20072068
+DT Review
+PD APR 2020
+PY 2020
+AB Autonomous navigation requires both a precise and robust mapping and
+   localization solution. In this context, Simultaneous Localization and
+   Mapping (SLAM) is a very well-suited solution. SLAM is used for many
+   applications including mobile robotics, self-driving cars, unmanned
+   aerial vehicles, or autonomous underwater vehicles. In these domains,
+   both visual and visual-IMU SLAM are well studied, and improvements are
+   regularly proposed in the literature. However, LiDAR-SLAM techniques
+   seem to be relatively the same as ten or twenty years ago. Moreover, few
+   research works focus on vision-LiDAR approaches, whereas such a fusion
+   would have many advantages. Indeed, hybridized solutions offer
+   improvements in the performance of SLAM, especially with respect to
+   aggressive motion, lack of light, or lack of visual features. This study
+   provides a comprehensive survey on visual-LiDAR SLAM. After a summary of
+   the basic idea of SLAM and its implementation, we give a complete review
+   of the state-of-the-art of SLAM research, focusing on solutions using
+   vision, LiDAR, and a sensor fusion of both modalities.
+RI Vivet, Damien/AAC-1431-2021
+OI Vivet, Damien/0000-0003-1909-5591
+ZA 0
+ZR 0
+ZS 0
+TC 295
+Z8 16
+ZB 4
+Z9 345
+EI 1424-8220
+DA 2020-04-01
+UT WOS:000537110500264
+PM 32272649
+ER
+
+PT J
+AU Merveille, Fomekong Fomekong Rachel
+   Jia, Baozhu
+   Xu, Zhizun
+   Fred, Bissih
+TI Enhancing Underwater SLAM Navigation and Perception: A Comprehensive
+   Review of Deep Learning Integration
+SO SENSORS
+VL 24
+IS 21
+AR 7034
+DI 10.3390/s24217034
+DT Review
+PD NOV 2024
+PY 2024
+AB Underwater simultaneous localization and mapping (SLAM) is essential for
+   effectively navigating and mapping underwater environments; however,
+   traditional SLAM systems have limitations due to restricted vision and
+   the constantly changing conditions of the underwater environment. This
+   study thoroughly examined the underwater SLAM technology, particularly
+   emphasizing the incorporation of deep learning methods to improve
+   performance. We analyzed the advancements made in underwater SLAM
+   algorithms. We explored the principles behind SLAM and deep learning
+   techniques, examining how these methods tackle the specific difficulties
+   encountered in underwater environments. The main contributions of this
+   work are a thorough assessment of the research into the use of deep
+   learning in underwater image processing and perception and a comparison
+   study of standard and deep learning-based SLAM systems. This paper
+   emphasizes specific deep learning techniques, including generative
+   adversarial networks (GANs), convolutional neural networks (CNNs), long
+   short-term memory (LSTM) networks, and other advanced methods to enhance
+   feature extraction, data fusion, scene understanding, etc. This study
+   highlights the potential of deep learning in overcoming the constraints
+   of traditional underwater SLAM methods, providing fresh opportunities
+   for exploration and industrial use.
+RI Jia, Baozhu/LKM-2369-2024; Xu, Zhizun/; FOMEKONG FOMEKONG, RACHEL MERVEILLE/
+OI Jia, Baozhu/0000-0001-9928-5242; Xu, Zhizun/0000-0002-5918-3425;
+   FOMEKONG FOMEKONG, RACHEL MERVEILLE/0009-0007-2659-3982
+TC 9
+ZS 0
+ZB 0
+Z8 0
+ZR 0
+ZA 0
+Z9 9
+EI 1424-8220
+DA 2024-11-16
+UT WOS:001350980400001
+PM 39517928
+ER
+
+EF

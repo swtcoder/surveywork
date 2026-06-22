@@ -1,0 +1,2708 @@
+﻿FN Clarivate Analytics Web of Science
+VR 1.0
+PT J
+AU Wu, Wenxin
+   Guo, Liang
+   Gao, Hongli
+   You, Zhichao
+   Liu, Yuekai
+   Chen, Zhiqiang
+TI YOLO-SLAM: A semantic SLAM system towards dynamic environment with
+   geometric constraint
+SO NEURAL COMPUTING & APPLICATIONS
+VL 34
+IS 8
+BP 6011
+EP 6026
+DI 10.1007/s00521-021-06764-3
+EA JAN 2022
+DT Article
+PD APR 2022
+PY 2022
+AB Simultaneous localization and mapping (SLAM), as one of the core
+   prerequisite technologies for intelligent mobile robots, has attracted
+   much attention in recent years. However, the traditional SLAM systems
+   rely on the static environment assumption, which becomes unstable for
+   the dynamic environment and further limits the real-world practical
+   applications. To deal with the problem, this paper presents a
+   dynamic-environment-robust visual SLAM system named YOLO-SLAM. In
+   YOLO-SLAM, a lightweight object detection network named Darknet19-YOLOv3
+   is designed, which adopts a low-latency backbone to accelerate and
+   generate essential semantic information for the SLAM system. Then, a new
+   geometric constraint method is proposed to filter dynamic features in
+   the detecting areas, where dynamic features can be distinguished by
+   utilizing the depth difference with Random Sample Consensus (RANSAC).
+   YOLO-SLAM composes the object detection approach and the geometric
+   constraint method in a tightly coupled manner, which is able to
+   effectively reduce the impact of dynamic objects. Experiments are
+   conducted on the challenging dynamic sequences of TUM dataset and Bonn
+   dataset to evaluate the performance of YOLO-SLAM. The results
+   demonstrate that the RMSE index of absolute trajectory error can be
+   significantly reduced to 98.13% compared with ORB-SLAM2 and 51.28%
+   compared with DS-SLAM, indicating that YOLO-SLAM is able to effectively
+   improve stability and accuracy in the highly dynamic environment.
+RI guo, Liang/HMO-8017-2023; liu, yuekai/IWD-8267-2023; You, Zhichao/HGC-2156-2022
+OI You, Zhichao/0000-0002-8207-4921
+ZB 1
+ZS 0
+TC 193
+ZA 0
+Z8 19
+ZR 0
+Z9 220
+SN 0941-0643
+EI 1433-3058
+DA 2022-01-20
+UT WOS:000740194200008
+ER
+
+PT J
+AU Wang, Yanan
+   Tian, Yaobin
+   Chen, Jiawei
+   Xu, Kun
+   Ding, Xilun
+TI A Survey of Visual SLAM in Dynamic Environment: The Evolution From
+   Geometric to Semantic Approaches
+SO IEEE TRANSACTIONS ON INSTRUMENTATION AND MEASUREMENT
+VL 73
+AR 2523221
+DI 10.1109/TIM.2024.3420374
+DT Article
+PD 2024
+PY 2024
+AB Simultaneous localization and mapping (SLAM) is crucial for the
+   progression of autonomous systems, including autonomous driving,
+   augmented reality (AR), and robotics. Traditionally reliant on static
+   environments, SLAM now confronts the complexities of the dynamic real
+   world. Advancements in artificial intelligence (AI) and deep learning
+   are propelling SLAM toward the enhanced management of these dynamics.
+   This survey presents a comprehensive analysis of visual SLAM in dynamic
+   settings, an area significantly advanced by semantic understanding and
+   sensor fusion technologies. It begins with an examination of geometric
+   SLAM methods, addressing their efficacy in static contexts and
+   limitations amidst dynamic changes. Subsequently, it focuses on
+   semantic-based SLAM techniques, emphasizing their capacity for nuanced
+   environmental representation and dynamic object management. In addition,
+   the survey explores cutting-edge multisensor fusion strategies that
+   substantially improve SLAM's robustness and precision in intricate
+   environments. We offer a critical review of persistent challenges,
+   including computational demands, sensor calibration, and the imperative
+   for real-time processing. The survey concludes by identifying fertile
+   areas for future research, highlighting the ongoing potential for SLAM
+   technology innovation to adapt to the ever-changing environmental
+   dynamics.
+RI chen, jiawei/ABF-7307-2021; XU, KUN/KCL-7242-2024
+OI chen, jiawei/0000-0002-3616-8409; XU, KUN/0000-0003-4733-393X
+ZB 0
+ZA 0
+TC 72
+Z8 4
+ZR 0
+ZS 0
+Z9 76
+SN 0018-9456
+EI 1557-9662
+DA 2024-07-26
+UT WOS:001270591100012
+ER
+
+PT J
+AU Zou, Qin
+   Sun, Qin
+   Chen, Long
+   Nie, Bu
+   Li, Qingquan
+TI A Comparative Analysis of LiDAR SLAM-Based Indoor Navigation for
+   Autonomous Vehicles
+SO IEEE TRANSACTIONS ON INTELLIGENT TRANSPORTATION SYSTEMS
+VL 23
+IS 7
+BP 6907
+EP 6921
+DI 10.1109/TITS.2021.3063477
+EA MAR 2021
+DT Article
+PD JUL 2022
+PY 2022
+AB Simultaneous localization and mapping (SLAM) is a fundamental technique
+   block in the indoor-navigation system for most autonomous vehicles and
+   robots. SLAM aims at building a global consistent map of the environment
+   while simultaneously determining the position and orientation of the
+   robot in this map. Significant advances have been made in visual SLAM
+   techniques in the past several years. However, due to the fragile
+   performance in tracking feature points in environments that lack
+   texture, e.g., a warehouse with blank white walls, visual SLAM can
+   hardly provide a reliable localization. Compared with visual SLAM, LiDAR
+   SLAM can often provide more robust localization in indoor environments
+   by using 3D spatial information directly captured by LiDAR point clouds.
+   Thus, LiDAR SLAM techniques are often employed in industrial
+   applications such as automated guided vehicles (AGVs). In the past
+   decades, a number of LiDAR SLAM methods have been proposed. However, the
+   strength and weakness points of various LiDAR SLAMs are not clear, which
+   may perplex the researchers and engineers. In this article, analysis and
+   comparisons are made on different LiDAR SLAM-based indoor navigation
+   methods, and extensive experiments are conducted to evaluate their
+   performances in real environments. The comparative analysis and results
+   can help researchers in academia and industry in constructing a suitable
+   LiDAR SLAM system for indoor navigation for their own usage scenarios.
+RI Zou, Qin/AFM-0040-2022; Li, Qingquan/G-4946-2019
+OI Zou, Qin/0000-0001-7955-0782; Li, Qingquan/0000-0002-2438-6046
+ZB 4
+Z8 19
+ZS 0
+ZA 0
+TC 253
+ZR 0
+Z9 299
+SN 1524-9050
+EI 1558-0016
+DA 2021-12-30
+UT WOS:000733536700001
+ER
+
+PT J
+AU Cadena, Cesar
+   Carlone, Luca
+   Carrillo, Henry
+   Latif, Yasir
+   Scaramuzza, Davide
+   Neira, Jose
+   Reid, Ian
+   Leonard, John J.
+TI Past, Present, and Future of Simultaneous Localization and Mapping:
+   Toward the Robust-Perception Age
+SO IEEE TRANSACTIONS ON ROBOTICS
+VL 32
+IS 6
+BP 1309
+EP 1332
+DI 10.1109/TRO.2016.2624754
+DT Article
+PD DEC 2016
+PY 2016
+AB Simultaneous localization and mapping (SLAM) consists in the concurrent
+   construction of a model of the environment (the map), and the estimation
+   of the state of the robot moving within it. The SLAM community has made
+   astonishing progress over the last 30 years, enabling large-scale
+   real-world applications and witnessing a steady transition of this
+   technology to industry. We survey the current state of SLAM and consider
+   future directions. We start by presenting what is now the de-facto
+   standard formulation for SLAM. We then review related work, covering a
+   broad set of topics including robustness and scalability in long-term
+   mapping, metric and semantic representations for mapping, theoretical
+   performance guarantees, active SLAM and exploration, and other new
+   frontiers. This paper simultaneously serves as a position paper and
+   tutorial to those who are users of SLAM. By looking at the published
+   research with a critical eye, we delineate open challenges and new
+   research issues, that still deserve careful scientific investigation.
+   The paper also contains the authors' take on two questions that often
+   animate discussions during robotics conferences: Do robots need SLAM?
+   and Is SLAM solved?
+RI Latif, Yasir/; Scaramuzza, Davide/; Cadena, Cesar/AAM-4987-2020; Neira Parra, José/F-8887-2013; Reid, Ian/; Neira, Jose/AAM-6571-2020; Carrillo Lindado, Henry David/
+OI Latif, Yasir/0000-0002-2529-5322; Scaramuzza,
+   Davide/0000-0002-3831-6778; Cadena, Cesar/0000-0002-2972-6011; Neira
+   Parra, José/0000-0003-0668-977X; Reid, Ian/0000-0001-7790-6423; Carrillo
+   Lindado, Henry David/0000-0002-1088-8942
+TC 2836
+ZS 1
+ZR 1
+ZB 37
+ZA 0
+Z8 275
+Z9 3576
+SN 1552-3098
+EI 1941-0468
+DA 2016-12-01
+UT WOS:000389849700001
+ER
+
+PT J
+AU Sun, Yuxiang
+   Liu, Ming
+   Meng, Max Q. -H.
+TI Improving RGB-D SLAM in dynamic environments: A motion removal approach
+SO ROBOTICS AND AUTONOMOUS SYSTEMS
+VL 89
+BP 110
+EP 122
+DI 10.1016/j.robot.2016.11.012
+DT Article
+PD MAR 2017
+PY 2017
+AB Visual Simultaneous Localization and Mapping (SLAM) based on RGB-D data
+   has developed as a fundamental approach for robot perception over the
+   past decades. There is an extensive literature regarding RGB-D SLAM and
+   its applications. However, most of existing RGB-D SLAM methods assume
+   that the traversed environments are static during the SLAM process. This
+   is because moving objects in dynamic environments can severely degrade
+   the SLAM performance. The static world assumption limits the
+   applications of RGB-D SLAM in dynamic environments. In order to address
+   this problem, we proposed a novel RGB-D data-based motion removal
+   approach and integrated it into the front end of RGB-D SLAM. The motion
+   removal approach acted as a pre-processing stage to filter out data that
+   were associated with moving objects. We conducted experiments using a
+   public RGB-D dataset. The results demonstrated that the proposed motion
+   removal approach was able to effectively improve RGB-D SLAM in various
+   challenging dynamic environments. (C) 2016 Elsevier B.V. All rights
+   reserved.
+RI Sun, Yuxiang/HPH-6656-2023; Liu, Ming/AAC-9891-2020; Meng, Max/C-8078-2009
+OI Sun, Yuxiang/0000-0002-7704-0559; Liu, Ming/0000-0002-4500-238X; 
+ZA 0
+TC 321
+ZR 0
+ZS 1
+Z8 36
+ZB 1
+Z9 368
+SN 0921-8890
+EI 1872-793X
+DA 2017-03-01
+UT WOS:000392676300010
+ER
+
+PT J
+AU Kazerouni, Iman Abaspur
+   Fitzgerald, Luke
+   Dooly, Gerard
+   Toal, Daniel
+TI A survey of state-of-the-art on visual SLAM
+SO EXPERT SYSTEMS WITH APPLICATIONS
+VL 205
+AR 117734
+DI 10.1016/j.eswa.2022.117734
+EA JUN 2022
+DT Review
+PD NOV 1 2022
+PY 2022
+AB This paper is an overview to Visual Simultaneous Localization and
+   Mapping (V-SLAM). We discuss the basic definitions in the SLAM and
+   vision system fields and provide a review of the state-of-the-art
+   methods utilized for mobile robot's vision and SLAM. This paper covers
+   topics from the basic SLAM methods, vision sensors, machine vision
+   algorithms for feature extraction and matching, Deep Learning (DL)
+   methods and datasets for Visual Odometry (VO) and Loop Closure (LC) in
+   V-SLAM applications. Several feature extraction and matching algorithms
+   are simulated to show a better vision of feature-based techniques.
+RI Toal, Daniel/B-4149-2015; Dooly, Gerard/AAZ-5761-2021; Abaspur Kazerouni, Iman/; FitzGerald, Luke/
+OI Abaspur Kazerouni, Iman/0000-0001-7327-4772; FitzGerald,
+   Luke/0000-0003-3707-8576
+ZA 0
+TC 316
+ZB 5
+ZR 0
+ZS 0
+Z8 9
+Z9 344
+SN 0957-4174
+EI 1873-6793
+DA 2022-07-20
+UT WOS:000823115900003
+ER
+
+PT J
+AU Cheng, Jun
+   Zhang, Liyan
+   Chen, Qihong
+   Hu, Xinrong
+   Cai, Jingcao
+TI A review of visual SLAM methods for autonomous driving vehicles
+SO ENGINEERING APPLICATIONS OF ARTIFICIAL INTELLIGENCE
+VL 114
+AR 104992
+DI 10.1016/j.engappai.2022.104992
+EA JUN 2022
+DT Review
+PD SEP 2022
+PY 2022
+AB Autonomous driving vehicles require both a precise localization and
+   mapping solution in different driving environment. In this context,
+   Simultaneous Localization and Mapping (SLAM) technology is a well-study
+   settlement. Light Detection and Ranging (LIDAR) and camera sensors are
+   commonly used for localization and perception. However, through ten or
+   twenty years of evolution, the LIDAR-SLAM method does not seem to have
+   changed much. Compared with the LIDAR based schemes, the visual SLAM has
+   a strong scene recognition ability with the advantages of low cost and
+   easy installation. Indeed, people are trying to replace LIDAR sensors
+   with camera only, or integrating other sensors on the basis of camera in
+   the field of autonomous driving. Based on the current research situation
+   of visual SLAM, this review covers the visual SLAM technologies. In
+   particular, we firstly illustrated the typical structure of visual SLAM.
+   Secondly, the state-of-the-art studies of visual and visual-based (i.e.
+   visual-inertial, visual-LIDAR, visual-LIDAR-IMU) SLAM are completely
+   reviewed, as well the positioning accuracy of our previous work are
+   compared with the well-known frameworks on the public datasets. Finally,
+   the key issues and the future development trend of visual SLAM
+   technologies for autonomous driving vehicles applications are discussed.
+RI Zhang, Liyan/; chen, qihong/LQK-0966-2024; Cai, Jingcao/HGA-1442-2022; Hu, Xinrong/HGA-1351-2022
+OI Zhang, Liyan/0000-0001-5161-2945; Cai, Jingcao/0000-0002-1440-9849; Hu,
+   Xinrong/0000-0001-6563-669X
+Z8 10
+TC 178
+ZA 0
+ZR 0
+ZB 7
+ZS 0
+Z9 202
+SN 0952-1976
+EI 1873-6769
+DA 2022-06-22
+UT WOS:000809927400002
+ER
+
+PT J
+AU Xu, Xiaobin
+   Zhang, Lei
+   Yang, Jian
+   Cao, Chenfei
+   Wang, Wen
+   Ran, Yingying
+   Tan, Zhiying
+   Luo, Minzhou
+TI A Review of Multi-Sensor Fusion SLAM Systems Based on 3D LIDAR
+SO REMOTE SENSING
+VL 14
+IS 12
+AR 2835
+DI 10.3390/rs14122835
+DT Review
+PD JUN 2022
+PY 2022
+AB The ability of intelligent unmanned platforms to achieve autonomous
+   navigation and positioning in a large-scale environment has become
+   increasingly demanding, in which LIDAR-based Simultaneous Localization
+   and Mapping (SLAM) is the mainstream of research schemes. However, the
+   LIDAR-based SLAM system will degenerate and affect the localization and
+   mapping effects in extreme environments with high dynamics or sparse
+   features. In recent years, a large number of LIDAR-based multi-sensor
+   fusion SLAM works have emerged in order to obtain a more stable and
+   robust system. In this work, the development process of LIDAR-based
+   multi-sensor fusion SLAM and the latest research work are highlighted.
+   After summarizing the basic idea of SLAM and the necessity of
+   multi-sensor fusion, this paper introduces the basic principles and
+   recent work of multi-sensor fusion in detail from four aspects based on
+   the types of fused sensors and data coupling methods. Meanwhile, we
+   review some SLAM datasets and compare the performance of five
+   open-source algorithms using the UrbanNav dataset. Finally, the
+   development trend and popular research directions of SLAM based on 3D
+   LIDAR multi-sensor fusion are discussed and summarized.
+RI xu, xiaobin/GZG-6910-2022; Zhang, Lei/; ran, yingying/GZG-7023-2022
+OI xu, xiaobin/0000-0001-6023-1984; Zhang, Lei/0000-0001-6381-021X; 
+ZS 1
+TC 229
+Z8 18
+ZA 0
+ZB 4
+ZR 0
+Z9 259
+EI 2072-4292
+DA 2022-07-06
+UT WOS:000818430700001
+ER
+
+PT J
+AU He, Jiaming
+   Li, Mingrui
+   Wang, Yangyang
+   Wang, Hongyu
+TI OVD-SLAM: An Online Visual SLAM for Dynamic Environments
+SO IEEE SENSORS JOURNAL
+VL 23
+IS 12
+BP 13210
+EP 13219
+DI 10.1109/JSEN.2023.3270534
+DT Article
+PD JUN 15 2023
+PY 2023
+AB Most existing dynamic simultaneous localization and mapping (SLAM)
+   methods integrating neural networks require high computational support
+   and predefined categories of dynamic objects. This article proposes an
+   online visual SLAM system without predefined dynamic labels for dynamic
+   environments, which is built on ORB-SLAM3. We combine semantic
+   information, depth information, and optical flow to distinguish
+   foreground and background and recognize dynamic regions. The foreground
+   points in dynamic areas are regarded as moving points. We also restore
+   static points on moving objects by the average reprojection error
+   between multiple frames to adapt to nonrigid motion and low-dynamic
+   environments. In pose optimization, we define an optimization weight for
+   every point to decrease the negative influence of potential dynamic
+   points. The experiments on TUM RGB-D and Bonn datasets show that
+   OVD-SLAM achieves more accurate and robust localization than other
+   state-of-art dynamic SLAM methods. To further verify our system's online
+   performance and robustness, we also test it in real dynamic scenes and
+   apply it to an augmented reality (AR) application using a handheld RGB-D
+   camera.
+RI Wang, Yangyang/; He, Jiaming/; MingRui, Li/IWE-0569-2023
+OI Wang, Yangyang/0000-0002-0426-7023; He, Jiaming/0009-0007-9529-7327; 
+TC 116
+ZR 0
+ZA 0
+ZB 0
+ZS 0
+Z8 9
+Z9 129
+SN 1530-437X
+EI 1558-1748
+DA 2023-08-16
+UT WOS:001014626700082
+ER
+
+PT J
+AU Cheng, Shuhong
+   Sun, Changhe
+   Zhang, Shijun
+   Zhang, Dianfan
+TI SG-SLAM: A Real-Time RGB-D Visual SLAM Toward Dynamic Scenes With
+   Semantic and Geometric Information
+SO IEEE TRANSACTIONS ON INSTRUMENTATION AND MEASUREMENT
+VL 72
+AR 7501012
+DI 10.1109/TIM.2022.3228006
+DT Article
+PD 2023
+PY 2023
+AB Simultaneous localization and mapping (SLAM) is one of the fundamental
+   capabilities for intelligent mobile robots to perform state estimation
+   in unknown environments. However, most visual SLAM systems rely on the
+   static scene assumption and consequently have severely reduced accuracy
+   and robustness in dynamic scenes. Moreover, the metric maps constructed
+   by many systems lack semantic information, so the robots cannot
+   understand their surroundings at a human cognitive level. In this
+   article, we propose SG-SLAM, which is a real-time RGB-D semantic visual
+   SLAM system based on the ORB-SLAM2 framework. First, SG-SLAM adds two
+   new parallel threads: an object detecting thread to obtain 2-D semantic
+   information and a semantic mapping thread. Then, a fast dynamic feature
+   rejection algorithm combining semantic and geometric information is
+   added to the tracking thread. Finally, they are published to the robot
+   operating system (ROS) system for visualization after generating 3-D
+   point clouds and 3-D semantic objects in the semantic mapping thread. We
+   performed an experimental evaluation on the TUM dataset, the Bonn
+   dataset, and the OpenLORIS-Scene dataset. The results show that SG-SLAM
+   is not only one of the most real-time, accurate, and robust systems in
+   dynamic scenes but also allows the creation of intuitive semantic metric
+   maps.
+RI Cheng, Shuhong/; Zhang, Shijun/GZH-3134-2022
+OI Cheng, Shuhong/0000-0003-0086-432X; Zhang, Shijun/0000-0002-5658-7715
+ZS 0
+ZB 0
+TC 173
+ZR 0
+Z8 8
+ZA 0
+Z9 184
+SN 0018-9456
+EI 1557-9662
+DA 2023-05-22
+UT WOS:000922147200076
+ER
+
+PT J
+AU Yin, Hesheng
+   Li, Shaomiao
+   Tao, Yu
+   Guo, Junlong
+   Huang, Bo
+TI Dynam-SLAM: An Accurate, Robust Stereo Visual-Inertial SLAM Method in
+   Dynamic Environments
+SO IEEE TRANSACTIONS ON ROBOTICS
+VL 39
+IS 1
+BP 289
+EP 308
+DI 10.1109/TRO.2022.3199087
+DT Article
+PD FEB 2023
+PY 2023
+AB Most existing vision-based simultaneous localization and mapping (SLAM)
+   systems and their variants still assume that the observation is
+   absolutely static and cannot work well in dynamic environments. Here, we
+   present the Dynam-SLAM (Dynam), a stereo visual-inertial SLAM system
+   capable of robust, accurate, and continuous work in high dynamic
+   environments. Our approach is devoted to loosely coupling the stereo
+   scene flow with an inertial measurement unit (IMU) for dynamic feature
+   detection and tightly coupling the dynamic and static features with the
+   IMU measurements for nonlinear optimization. First, the scene flow
+   uncertainty caused by measurement noise is modeled to derive the
+   accurate motion likelihood of landmarks. Meanwhile, to cope with highly
+   dynamic environments, we additionally construct the virtual landmarks
+   based on the detected dynamic features. Then, we build a tightly
+   coupled, nonlinear optimization-based SLAM system to estimate the camera
+   state by fusing IMU measurements and feature observations. Finally, we
+   evaluate the proposed dynamic feature detection module (DFM) and the
+   overall SLAM system in various benchmark datasets. Experimental results
+   show that the Dynam is almost unaffected by DFM and performs well in
+   static EuRoC datasets. Dynam outperforms the current state-of-the-art
+   visual and visual-inertial SLAM implementations in terms of accuracy and
+   robustness in self-collected dynamic datasets. The average absolute
+   trajectory error of Dynam in the dynamic benchmark datasets is similar
+   to 90% lower than that of VINS-Fusion, similar to 84% lower than that of
+   ORB-SLAM3, and -88% lower than that of Kimera.
+OI Tao, Yu/0000-0002-1466-476X; Yin, hesheng/0000-0003-3403-6231
+ZR 0
+TC 105
+ZA 0
+Z8 4
+ZB 0
+ZS 0
+Z9 111
+SN 1552-3098
+EI 1941-0468
+DA 2023-02-01
+UT WOS:000935144900017
+ER
+
+PT J
+AU Ebadi, Kamak
+   Bernreiter, Lukas
+   Biggie, Harel
+   Catt, Gavin
+   Chang, Yun
+   Chatterjee, Arghya
+   Denniston, Christopher E.
+   Deschenes, Simon-Pierre
+   Harlow, Kyle
+   Khattak, Shehryar
+   Nogueira, Lucas
+   Palieri, Matteo
+   Petracek, Pavel
+   Petrlik, Matej
+   Reinke, Andrzej
+   Kratky, Vit
+   Zhao, Shibo
+   Agha-mohammadi, Ali-akbar
+   Alexis, Kostas
+   Heckman, Christoffer
+   Khosoussi, Kasra
+   Kottege, Navinda
+   Morrell, Benjamin
+   Hutter, Marco
+   Pauling, Fred
+   Pomerleau, Francois
+   Saska, Martin
+   Scherer, Sebastian
+   Siegwart, Roland
+   Williams, Jason L.
+   Carlone, Luca
+TI Present and Future of SLAM in Extreme Environments: The DARPA SubT
+   Challenge
+SO IEEE TRANSACTIONS ON ROBOTICS
+VL 40
+BP 936
+EP 959
+DI 10.1109/TRO.2023.3323938
+DT Article
+PD 2024
+PY 2024
+AB This article surveys recent progress and discusses future opportunities
+   for simultaneous localization and mapping (SLAM) in extreme underground
+   environments. SLAM in subterranean environments, from tunnels, caves,
+   and man-made underground structures on Earth, to lava tubes on Mars, is
+   a key enabler for a range of applications, such as planetary
+   exploration, search and rescue, disaster response, and automated mining,
+   among others. SLAM in underground environments has recently received
+   substantial attention, thanks to the DARPA Subterranean (SubT)
+   Challenge, a global robotics competition aimed at assessing and pushing
+   the state of the art in autonomous robotic exploration and mapping in
+   complex underground environments. This article reports on the state of
+   the art in underground SLAM by discussing different SLAM strategies and
+   results across six teams that participated in the three-year-long SubT
+   competition. In particular, the article has four main goals. First, we
+   review the algorithms, architectures, and systems adopted by the teams;
+   particular emphasis is put on light detection and ranging
+   (LIDAR)-centric SLAM solutions (the go-to approach for virtually all
+   teams in the competition), heterogeneous multirobot operation (including
+   both aerial and ground robots), and real-world underground operation
+   (from the presence of obscurants to the need to handle tight
+   computational constraints). We do not shy away from discussing the
+   "dirty details" behind the different SubT SLAM systems, which are often
+   omitted from technical papers. Second, we discuss the maturity of the
+   field by highlighting what is possible with the current SLAM systems and
+   what we believe is within reach with some good systems engineering.
+   Third, we outline what we believe are fundamental open problems, which
+   are likely to require further research to break through. Finally, we
+   provide a list of open-source SLAM implementations and datasets that
+   have been produced during the SubT challenge and related efforts and
+   constitute a useful resource for researchers and practitioners.
+RI Kottege, Navinda/J-2649-2014; Biggie, Harel/; Pauling, Frederick/; Siegwart, Roland/A-4495-2008; Scherer, Sebastian/; Alexis, Kostas/HKM-4911-2023; Bernreiter, Lukas/; Petrlik, Matej/JPK-7022-2023; Khosoussi, Kasra/KDO-3248-2024; Petráček, Pavel/ABI-4451-2020; Morrell, Benjamin/AAE-5526-2019; Saska, Martin/L-3669-2013; Chang, Yun/; Khattak, Shehryar/AAR-8935-2020; Pomerleau, François/N-7629-2017; Krátký, Vít/GLN-8034-2022; Harlow, Kyle/; Chatterjee, Arghya/; Denniston, Christopher/; Deschênes, Simon-Pierre/; Ebadi, Kamak/; Catt, Gavin/C-1084-2019; Williams, Jason/
+OI Biggie, Harel/0000-0002-6281-1218; Pauling,
+   Frederick/0009-0003-0758-8230; Scherer, Sebastian/0000-0002-8373-4688;
+   Bernreiter, Lukas/0000-0002-3162-0363; Petrlik,
+   Matej/0000-0002-5337-9558; Chang, Yun/0000-0002-2829-5256; Khattak,
+   Shehryar/0000-0002-9304-1455; Pomerleau, François/0000-0003-1288-2744;
+   Krátký, Vít/0000-0002-1914-742X; Harlow, Kyle/0000-0002-9092-3655;
+   Chatterjee, Arghya/0000-0002-0110-2311; Denniston,
+   Christopher/0000-0003-4188-5186; Deschênes,
+   Simon-Pierre/0000-0003-0594-5487; Ebadi, Kamak/0000-0002-4094-7077;
+   Catt, Gavin/0000-0002-7788-6618; Williams, Jason/0000-0002-2416-075X
+Z8 16
+ZS 0
+ZR 0
+ZA 0
+TC 151
+ZB 0
+Z9 183
+SN 1552-3098
+EI 1941-0468
+DA 2024-02-28
+UT WOS:001141488700007
+ER
+
+PT J
+AU Mur-Artal, Raul
+   Tardos, Juan D.
+TI ORB-SLAM2: An Open-Source SLAM System for Monocular, Stereo, and RGB-D
+   Cameras
+SO IEEE TRANSACTIONS ON ROBOTICS
+VL 33
+IS 5
+BP 1255
+EP 1262
+DI 10.1109/TRO.2017.2705103
+DT Article
+PD OCT 2017
+PY 2017
+AB We present ORB-SLAM2, a complete simultaneous localization and mapping
+   (SLAM) system for monocular, stereo and RGB-D cameras, including map
+   reuse, loop closing, and relocalization capabilities. The system works
+   in real time on standard central processing units in a wide variety of
+   environments from small hand-held indoors sequences, to drones flying in
+   industrial environments and cars driving around a city. Our back-end,
+   based on bundle adjustment with monocular and stereo observations,
+   allows for accurate trajectory estimation with metric scale. Our system
+   includes a lightweight localization mode that leverages visual odometry
+   tracks for unmapped regions and matches with map points that allow for
+   zero-drift localization. The evaluation on 29 popular public sequences
+   shows that our method achieves state-of-the-art accuracy, being in most
+   cases the most accurate SLAM solution. We publish the source code, not
+   only for the benefit of the SLAM community, but with the aim of being an
+   out-of-the-box SLAM solution for researchers in other fields.
+RI Tardos, Juan/F-9204-2013
+OI Tardos, Juan/0000-0002-4518-5876
+ZS 4
+ZR 0
+Z8 162
+ZB 43
+TC 5044
+ZA 0
+Z9 5411
+SN 1552-3098
+EI 1941-0468
+DA 2017-10-01
+UT WOS:000412235700019
+ER
+
+PT J
+AU Labbe, Mathieu
+   Michaud, Francois
+TI RTAB-Map as an open-source lidar and visual simultaneous localization
+   and mapping library for large-scale and long-term online operation
+SO JOURNAL OF FIELD ROBOTICS
+VL 36
+IS 2
+BP 416
+EP 446
+DI 10.1002/rob.21831
+DT Article
+PD MAR 2019
+PY 2019
+AB Distributed as an open-source library since 2013, real-time
+   appearance-based mapping (RTAB-Map) started as an appearance-based loop
+   closure detection approach with memory management to deal with
+   large-scale and long-term online operation. It then grew to implement
+   simultaneous localization and mapping (SLAM) on various robots and
+   mobile platforms. As each application brings its own set of constraints
+   on sensors, processing capabilities, and locomotion, it raises the
+   question of which SLAM approach is the most appropriate to use in terms
+   of cost, accuracy, computation power, and ease of integration. Since
+   most of SLAM approaches are either visual- or lidar-based, comparison is
+   difficult. Therefore, we decided to extend RTAB-Map to support both
+   visual and lidar SLAM, providing in one package a tool allowing users to
+   implement and compare a variety of 3D and 2D solutions for a wide range
+   of applications with different robots and sensors. This paper presents
+   this extended version of RTAB-Map and its use in comparing, both
+   quantitatively and qualitatively, a large selection of popular
+   real-world datasets (e.g., KITTI, EuRoC, TUM RGB-D, MIT Stata Center on
+   PR2 robot), outlining strengths, and limitations of visual and lidar
+   SLAM configurations from a practical perspective for autonomous
+   navigation applications.
+OI Michaud, Francois/0000-0002-3639-7770; Labbé,
+   Mathieu/0000-0003-0778-5595
+ZS 0
+ZR 0
+ZB 9
+ZA 0
+TC 694
+Z8 15
+Z9 813
+SN 1556-4959
+EI 1556-4967
+DA 2019-03-01
+UT WOS:000458335100006
+ER
+
+PT J
+AU Xiao, Linhui
+   Wang, Jinge
+   Qiu, Xiaosong
+   Rong, Zheng
+   Zou, Xudong
+TI Dynamic-SLAM: Semantic monocular visual localization and mapping based
+   on deep learning in dynamic environment
+SO ROBOTICS AND AUTONOMOUS SYSTEMS
+VL 117
+BP 1
+EP 16
+DI 10.1016/j.robot.2019.03.012
+DT Article
+PD JUL 2019
+PY 2019
+AB When working in dynamic environment, traditional SLAM framework performs
+   poorly due to interference from dynamic objects. By taking advantages of
+   deep learning in object detection, a semantic simultaneous localization
+   and mapping framework named Dynamic-SLAM is proposed, in order to solve
+   the problem of SLAM in dynamic environment. First, based on the
+   convolutional neural network, an SSD object detector which combines
+   prior knowledge is constructed to detect dynamic objects in the newly
+   detection thread at semantic level. Then, in view of low recall rate of
+   the existing SSD object detection network, a missed detection
+   compensation algorithm based on the speed invariance in adjacent frames
+   is proposed, which greatly improves the recall rate of detection.
+   Finally, a feature-based visual SLAM system is constructed, which
+   processes the feature points of dynamic objects through a selective
+   tracking algorithm in the tracking thread, to significantly reduce the
+   error of pose estimation caused by incorrect matching. The recall rate
+   of the system is increased from 82.3% to 99.8% compared with the
+   original SSD network. Several experiments show that the localization
+   accuracy of Dynamic-SLAM is higher than the state-of-the-art systems.
+   The system successfully localizes and constructs an accurate
+   environmental map in real-world dynamic environment by using a mobile
+   robot. In sum, our experimental demonstrations verify that Dynamic-SLAM
+   shows improved accuracy and robustness in robot localization and mapping
+   comparing to the state-of-the-art SLAM system in dynamic environment.
+   (C) 2019 Elsevier B.V. All rights reserved.
+RI Xiao, Linhui/HJO-8602-2023; Rong, Zheng/AAF-5725-2019
+OI Xiao, Linhui/0000-0003-2592-5264; Rong, Zheng/0000-0002-9096-6049
+ZS 0
+ZB 3
+ZR 0
+ZA 0
+TC 274
+Z8 47
+Z9 338
+SN 0921-8890
+EI 1872-793X
+DA 2019-07-01
+UT WOS:000469898500001
+ER
+
+PT J
+AU Yarovoi, Andrew
+   Cho, Yong Kwon
+TI Review of simultaneous localization and mapping (SLAM) for construction
+   robotics applications
+SO AUTOMATION IN CONSTRUCTION
+VL 162
+AR 105344
+DI 10.1016/j.autcon.2024.105344
+EA MAR 2024
+DT Review
+PD JUN 2024
+PY 2024
+AB With the increasing affordability of robot technologies and the
+   reduction in size and weight of autonomous systems, the deployment of
+   autonomous robotic systems on construction sites has gained significant
+   attention. One major challenge faced by these systems is the accurate
+   mapping and localization within an environment that constantly evolves
+   on a daily basis. This computational problem, known as simultaneous
+   localization and mapping (SLAM), has garnered substantial interest,
+   leading to the proposal of various algorithms in recent years. This
+   paper aims to provide a comprehensive overview of the SLAM algorithms by
+   presenting the necessary background information, discussing the
+   challenges involved in general, examining common approaches, and
+   highlighting recent developments. Furthermore, the specific
+   considerations related to deploying SLAM in construction environments
+   are addressed. In order to provide practical insights into the
+   advantages and use cases of state-of-the-art SLAM algorithms, a rigorous
+   evaluation is conducted within a construction environment
+OI Yarovoi, Anew/0009-0009-1481-2724; Cho, Yong/0000-0002-3677-8899
+ZS 0
+TC 68
+ZB 1
+ZA 0
+ZR 0
+Z8 1
+Z9 73
+SN 0926-5805
+EI 1872-7891
+DA 2024-05-03
+UT WOS:001209691100001
+ER
+
+PT J
+AU Lajoie, Pierre-Yves
+   Beltrame, Giovanni
+TI Swarm-SLAM: Sparse Decentralized Collaborative Simultaneous Localization
+   and Mapping Framework for Multi-Robot Systems
+SO IEEE ROBOTICS AND AUTOMATION LETTERS
+VL 9
+IS 1
+BP 475
+EP 482
+DI 10.1109/LRA.2023.3333742
+DT Article
+PD JAN 2024
+PY 2024
+AB Collaborative Simultaneous Localization And Mapping (C-SLAM) is a vital
+   component for successful multi-robot operations in environments without
+   an external positioning system, such as indoors, underground or
+   underwater. In this paper, we introduce Swarm-SLAM, an open-source
+   C-SLAM system that is designed to be scalable, flexible, decentralized,
+   and sparse, which are all key properties in swarm robotics. Our system
+   supports lidar, stereo, and RGB-D sensing, and it includes a novel
+   inter-robot loop closure prioritization technique that reduces
+   communication and accelerates convergence. We evaluated our ROS 2
+   implementation on five different datasets, and in a real-world
+   experiment with three robots communicating through an ad-hoc network.
+RI Beltrame, Giovanni/AGI-8030-2022; Lajoie, Pierre-Yves/ABE-2086-2020
+OI Beltrame, Giovanni/0000-0001-9755-8630; Lajoie,
+   Pierre-Yves/0000-0002-7495-8567
+ZS 0
+ZA 0
+Z8 4
+ZR 0
+TC 104
+ZB 0
+Z9 124
+SN 2377-3766
+DA 2024-01-06
+UT WOS:001123441400012
+ER
+
+PT J
+AU Bescos, Berta
+   Facil, Jose M.
+   Civera, Javier
+   Neira, Jose
+TI DynaSLAM: Tracking, Mapping, and Inpainting in Dynamic Scenes
+SO IEEE ROBOTICS AND AUTOMATION LETTERS
+VL 3
+IS 4
+BP 4076
+EP 4083
+DI 10.1109/LRA.2018.2860039
+DT Article
+PD OCT 2018
+PY 2018
+AB The assumption of scene rigidity is typical in SLAM algorithms. Such a
+   strong assumption limits the use of most visual SLAM systems in
+   populated real-world environments, which are the target of several
+   relevant applications like service robotics or autonomous vehicles. In
+   this letter we present DynaSLAM, a visual SLAM system that, building on
+   ORB-SLAM2, adds the capabilities of dynamic object detection and
+   background inpainting. DynaSLAM is robust in dynamic scenarios for
+   monocular, stereo, and RGB-D configurations. We are capable of detecting
+   the moving objects either by multiview geometry, deep learning, or both.
+   Having a static map of the scene allows inpainting the frame background
+   that has been occluded by such dynamic objects. We evaluate our system
+   in public monocular, stereo, and RGB-D datasets. We study the impact of
+   several accuracy/speed trade-offs to assess the limits of the proposed
+   methodology. DynaSLAM outperforms the accuracy of standard visual SLAM
+   baselines in highly dynamic scenarios. And it also estimates a map of
+   the static parts of the scene, which is a must for long-term
+   applications in real-world environments.
+RI Civera, Javier/I-3651-2015; Neira Parra, José/F-8887-2013; Bescós Torcal, Berta/; Neira, Jose/AAM-6571-2020; Facil, Jose M/
+OI Civera, Javier/0000-0003-1368-1151; Neira Parra,
+   José/0000-0003-0668-977X; Bescós Torcal, Berta/0000-0003-1188-8415;
+   Facil, Jose M/0000-0002-8757-4749
+ZR 0
+TC 960
+ZB 6
+ZS 1
+ZA 0
+Z8 175
+Z9 1187
+SN 2377-3766
+DA 2018-10-01
+UT WOS:000442338200002
+ER
+
+PT J
+AU Gomez-Ojeda, Ruben
+   Moreno, Francisco-Angel
+   Zuniga-Noel, David
+   Scaramuzza, Davide
+   Gonzalez-Jimenez, Javier
+TI PL-SLAM: A Stereo SLAM System Through the Combination of Points and Line
+   Segments
+SO IEEE TRANSACTIONS ON ROBOTICS
+VL 35
+IS 3
+BP 734
+EP 746
+DI 10.1109/TRO.2019.2899783
+DT Article
+PD JUN 2019
+PY 2019
+AB Traditional approaches to stereo visual simultaneous localization and
+   mapping (SLAM) rely on point features to estimate the camera trajectory
+   and build a map of the environment. In low-textured environments,
+   though, it is often difficult to find a sufficient number of reliable
+   point features and, as a consequence, the performance of such algorithms
+   degrades. This paper proposes PL-SLAM, a stereo visual SLAM system that
+   combines both points and line segments to work robustly in a wider
+   variety of scenarios, particularly in those where point features are
+   scarce or not well-distributed in the image. PL-SLAM leverages both
+   points and line segments at all the instances of the process: visual
+   odometry, keyframe selection, bundle adjustment, etc. We contribute also
+   with a loop-closure procedure through a novel bag-of-words approach that
+   exploits the combined descriptive power of the two kinds of features.
+   Additionally, the resulting mapis richer and more diverse in
+   three-dimensional elements, which can be exploited to infer valuable,
+   high-level scene structures, such as planes, empty spaces, ground plane,
+   etc. (not addressed in this paper). Our proposal has been tested with
+   several popular datasets (such as EuRoC or KITTI), and is compared with
+   state-of-the-art methods such as ORB-SLAM2, revealing a more robust
+   performance in most of the experiments while still running in real time.
+   An open-source version of the PL-SLAM C++ code has been released for the
+   benefit of the community.
+RI Moreno, Francisco-Angel/AAC-8584-2022; Zuñiga-Noël, David/; Scaramuzza, Davide/; Gonzalez-Jimenez, Javier/D-5774-2011; Gomez-Ojeda, Ruben/
+OI Moreno, Francisco-Angel/0000-0003-2997-7571; Zuñiga-Noël,
+   David/0000-0002-8542-5192; Scaramuzza, Davide/0000-0002-3831-6778;
+   Gonzalez-Jimenez, Javier/0000-0003-3845-3497; Gomez-Ojeda,
+   Ruben/0000-0002-5338-1746
+Z8 62
+ZS 0
+ZA 0
+ZR 0
+TC 437
+ZB 2
+Z9 513
+SN 1552-3098
+EI 1941-0468
+DA 2019-06-01
+UT WOS:000517266900015
+ER
+
+PT J
+AU Sun, Qian
+   Wang, Hao
+   Liu, Wa
+   Zou, Junjing
+   Ye, Fang
+   Li, Yibing
+TI An Improved Stereo Visual-Inertial SLAM Algorithm Based on
+   Point-and-Line Features for Subterranean Environments
+SO IEEE TRANSACTIONS ON VEHICULAR TECHNOLOGY
+VL 74
+IS 3
+BP 3925
+EP 3940
+DI 10.1109/TVT.2024.3492388
+DT Article
+PD MAR 2025
+PY 2025
+AB Simultaneous Localization and Mapping (SLAM) in GPS-denied,
+   perceptually-degraded and complex subterranean environments is a
+   challenging problem. A stereo visual-inertial SLAM algorithm for
+   subterranean environments is proposed in this paper. Firstly, an image
+   enhancement algorithm for SLAM is proposed to enhance low-light images
+   of subterranean environments in real time. Secondly, line features,
+   represented by utilizing Pl & uuml;cker coordinates and standard
+   orthogonal, are added on the basis of existing point features. To reduce
+   the computational burden and maintain real-time performance, an improved
+   line feature matching and screening strategy is proposed by using the
+   line feature geometric feature filter. Experimental results in EuRoC,
+   OIVIO datasets and real subterranean environments show that the method
+   proposed in this paper possesses high positioning accuracy and system
+   robustness.
+RI Ye, Fang/; Sun, Qian/AAG-2432-2019; Li, Yibing/
+OI Ye, Fang/0000-0002-6324-2766; Sun, Qian/0000-0001-7267-7545; Li,
+   Yibing/0000-0002-8811-6379
+ZA 0
+Z8 1
+ZB 1
+TC 20
+ZR 0
+ZS 0
+Z9 22
+SN 0018-9545
+EI 1939-9359
+DA 2025-03-14
+UT WOS:001438247400004
+ER
+
+PT J
+AU Chen, Weifeng
+   Shang, Guangtao
+   Ji, Aihong
+   Zhou, Chengjun
+   Wang, Xiyang
+   Xu, Chonghui
+   Li, Zhenxiong
+   Hu, Kai
+TI An Overview on Visual SLAM: From Tradition to Semantic
+SO REMOTE SENSING
+VL 14
+IS 13
+AR 3010
+DI 10.3390/rs14133010
+DT Review
+PD JUL 2022
+PY 2022
+AB Visual SLAM (VSLAM) has been developing rapidly due to its advantages of
+   low-cost sensors, the easy fusion of other sensors, and richer
+   environmental information. Traditional visionbased SLAM research has
+   made many achievements, but it may fail to achieve wished results in
+   challenging environments. Deep learning has promoted the development of
+   computer vision, and the combination of deep learning and SLAM has
+   attracted more and more attention. Semantic information, as high-level
+   environmental information, can enable robots to better understand the
+   surrounding environment. This paper introduces the development of VSLAM
+   technology from two aspects: traditional VSLAM and semantic VSLAM
+   combined with deep learning. For traditional VSLAM, we summarize the
+   advantages and disadvantages of indirect and direct methods in detail
+   and give some classical VSLAM open-source algorithms. In addition, we
+   focus on the development of semantic VSLAM based on deep learning.
+   Starting with typical neural networks CNN and RNN, we summarize the
+   improvement of neural networks for the VSLAM system in detail. Later, we
+   focus on the help of target detection and semantic segmentation for
+   VSLAM semantic information introduction. We believe that the development
+   of the future intelligent era cannot be without the help of semantic
+   technology. Introducing deep learning into the VSLAM system to provide
+   semantic information can help robots better perceive the surrounding
+   environment and provide people with higher-level help.
+RI L, zhenxiong/; 陈, 炜峰/; Zhou, Chengjun/HHZ-6932-2022; Ji, Aihong/; Hu, Kai/AAC-1429-2022; xu, chonghui xu/; Wang, xiyang/; Shang, Guangtao/
+OI L, zhenxiong/0000-0001-8926-2653; 陈, 炜峰/0000-0002-2650-7198; Zhou,
+   Chengjun/0000-0002-3127-7868; Ji, Aihong/0000-0002-1905-0564; Hu,
+   Kai/0000-0001-7181-9935; xu, chonghui xu/0000-0001-7579-7921; Wang,
+   xiyang/0000-0002-8550-8334; Shang, Guangtao/0000-0002-4677-6221
+Z8 12
+ZR 0
+ZA 0
+ZB 1
+ZS 0
+TC 166
+Z9 196
+EI 2072-4292
+DA 2022-07-14
+UT WOS:000822138800001
+ER
+
+PT J
+AU Zhou, Shixiang
+   Liu, Guizhou
+   Wang, Changshun
+   Zhang, Yue
+   Yan, Chunze
+   Shi, Yusheng
+TI Thermal debinding for stereolithography additive manufacturing of
+   advanced ceramic parts: A comprehensive review
+SO MATERIALS & DESIGN
+VL 238
+AR 112632
+DI 10.1016/j.matdes.2024.112632
+EA JAN 2024
+DT Review
+PD FEB 2024
+PY 2024
+AB Stereolithography additive manufacturing (SLAM) has exhibited great
+   potential for fabricating advanced ceramic objects with geometrically
+   complicated structures for use in diverse fields owing to its excellent
+   feature resolution and high surface quality. However, it is difficult to
+   fabricate advanced ceramic parts with desired performance for structural
+   and functional applications using this technology, because numerous
+   binders used in ceramic SLAM must be removed by thermal debinding (TD),
+   resulting in various defects generation and long processing period. In
+   this review, we first focus on the raw materials used to create
+   photocurable ceramic suspensions that greatly affect the TD process. We
+   then highlight three important issues related to the TD process: TD
+   mechanism, characterization method, and TD procedure design. Besides,
+   this review summarizes the basis and principles for designing reasonable
+   TD profiles for various practical applications. Finally, this review
+   presents the challenges and future perspective for TD of ceramic SLAM.
+   This review provides an overview of the crucial TD process for advanced
+   ceramic components fabricated using SLAM approach, thus providing
+   valuable reference information and helping readers grasp the theoretical
+   foundation for the targeted design of TD schemes to stimulate the
+   development of advanced ceramic parts manufactured by SLAM in both
+   academia and industry.
+RI Shixiang, Zhou/; Yan, Chunze/IAQ-2618-2023
+OI Shixiang, Zhou/0009-0007-2292-1942; 
+ZR 0
+ZS 1
+ZB 2
+Z8 2
+TC 129
+ZA 0
+Z9 134
+SN 0264-1275
+EI 1873-4197
+DA 2024-02-22
+UT WOS:001158606200001
+ER
+
+PT J
+AU Liu, Yubao
+   Jun, Miura
+TI RDS-SLAM: Real-Time Dynamic SLAM Using Semantic Segmentation Methods
+SO IEEE ACCESS
+VL 9
+BP 23772
+EP 23785
+DI 10.1109/ACCESS.2021.3050617
+DT Article
+PD 2021
+PY 2021
+AB The scene rigidity is a strong assumption in typical visual Simultaneous
+   Localization and Mapping (vSLAM) algorithms. Such strong assumption
+   limits the usage of most vSLAM in dynamic real-world environments, which
+   are the target of several relevant applications such as augmented
+   reality, semantic mapping, unmanned autonomous vehicles, and service
+   robotics. Many solutions are proposed that use different kinds of
+   semantic segmentation methods (e.g., Mask R-CNN, SegNet) to detect
+   dynamic objects and remove outliers. However, as far as we know, such
+   kind of methods wait for the semantic results in the tracking thread in
+   their architecture, and the processing time depends on the segmentation
+   methods used. In this paper, we present RDS-SLAM, a real-time visual
+   dynamic SLAM algorithm that is built on ORB-SLAM3 and adds a semantic
+   thread and a semantic-based optimization thread for robust tracking and
+   mapping in dynamic environments in real-time. These novel threads run in
+   parallel with the others, and therefore the tracking thread does not
+   need to wait for the semantic information anymore. Besides, we propose
+   an algorithm to obtain as the latest semantic information as possible,
+   thereby making it possible to use segmentation methods with different
+   speeds in a uniform way. We update and propagate semantic information
+   using the moving probability, which is saved in the map and used to
+   remove outliers from tracking using a data association algorithm.
+   Finally, we evaluate the tracking accuracy and real-time performance
+   using the public TUM RGB-D datasets and Kinect camera in dynamic indoor
+   scenarios. Source code and demo:
+   https://github.com/yubaoliu/RDS-SLAM.git
+OI Liu, Yubao/0000-0003-3614-0198; Miura, Jun/0000-0003-0153-2570
+TC 244
+ZS 0
+ZR 0
+ZA 0
+Z8 35
+ZB 0
+Z9 288
+SN 2169-3536
+DA 2021-01-01
+UT WOS:000617369600001
+ER
+
+PT J
+AU Bresson, Guillaume
+   Alsayed, Zayed
+   Yu, Li
+   Glaser, Sebastien
+TI Simultaneous Localization and Mapping: A Survey of Current Trends in
+   Autonomous Driving
+SO IEEE TRANSACTIONS ON INTELLIGENT VEHICLES
+VL 2
+IS 3
+BP 194
+EP 220
+DI 10.1109/TIV.2017.2749181
+DT Article
+PD SEP 2017
+PY 2017
+AB In this paper, we propose a survey of the Simultaneous Localization And
+   Mapping (SLAM) field when considering the recent evolution of autonomous
+   driving. The growing interest regarding self-driving cars has given new
+   directions to localization and mapping techniques. In this survey, we
+   give an overview of the different branches of SLAM before going into the
+   details of specific trends that are of interest when considered with
+   autonomous applications in mind. We first present the limits of
+   classical approaches for autonomous driving and discuss the criteria
+   that are essential for this kind of application. We then review the
+   methods where the identified challenges are tackled. We mostly focus on
+   approaches building and reusing long-term maps in various conditions
+   (weather, season, etc.). We also go through the emerging domain of
+   multivehicle SLAM and its link with self-driving cars. We survey the
+   different paradigms of that field (centralized and distributed) and the
+   existing solutions. Finally, we conclude by giving an overview of the
+   various large-scale experiments that have been carried out until now and
+   discuss the remaining challenges and future orientations.
+OI YU, 　Li/0000-0001-9258-5963
+Z8 45
+ZS 0
+TC 629
+ZA 0
+ZB 9
+ZR 0
+Z9 753
+SN 2379-8858
+EI 2379-8904
+DA 2017-09-01
+UT WOS:000722377800005
+ER
+
+PT J
+AU Xu, Kuan
+   Hao, Yuefan
+   Yuan, Shenghai
+   Wang, Chen
+   Xie, Lihua
+TI AirSLAM: An Efficient and Illumination-Robust Point-Line Visual SLAM
+   System
+SO IEEE TRANSACTIONS ON ROBOTICS
+VL 41
+BP 1673
+EP 1692
+DI 10.1109/TRO.2025.3539171
+DT Article
+PD 2025
+PY 2025
+AB In this article, we present an efficient visual simultaneous
+   localization and mapping (SLAM) system designed to tackle both
+   short-term and long-term illumination challenges. Our system adopts a
+   hybrid approach that combines deep learning techniques for feature
+   detection and matching with traditional back-end optimization methods.
+   Specifically, we propose a unified convolutional neural network that
+   simultaneously extracts keypoints and structural lines. These features
+   are then associated, matched, triangulated, and optimized in a coupled
+   manner. In addition, we introduce a lightweight relocalization pipeline
+   that reuses the built map, where keypoints, lines, and a structure graph
+   are used to match the query frame with the map. To enhance the
+   applicability of the proposed system to real-world robots, we deploy and
+   accelerate the feature detection and matching networks using C++ and
+   NVIDIA TensorRT. Extensive experiments conducted on various datasets
+   demonstrate that our system outperforms other state-of-the-art visual
+   SLAM systems in illumination-challenging environments. Efficiency
+   evaluations show that our system can run at a rate of 73Hz on a PC and
+   40Hz on an embedded platform.
+RI Yuan, Shenghai/JDM-6241-2023; Xie, Lihua/; Wang, Chen/AAO-6022-2020
+OI Yuan, Shenghai/0009-0003-1887-6342; Xie, Lihua/0000-0002-7137-4136;
+   Wang, Chen/0000-0002-4630-0805
+ZB 0
+ZS 0
+TC 57
+ZA 0
+Z8 3
+ZR 0
+Z9 60
+SN 1552-3098
+EI 1941-0468
+DA 2025-03-12
+UT WOS:001438162300002
+ER
+
+PT J
+AU Perera, Gayan
+   Broadbent, Matthew
+   Callard, Felicity
+   Chang, Chin-Kuo
+   Downs, Johnny
+   Dutta, Rina
+   Fernandes, Andrea
+   Hayes, Richard D.
+   Henderson, Max
+   Jackson, Richard
+   Jewell, Amelia
+   Kadra, Giouliana
+   Little, Ryan
+   Pritchard, Megan
+   Shetty, Hitesh
+   Tulloch, Alex
+   Stewart, Robert
+TI Cohort profile of the South London and Maudsley NHS Foundation Trust
+   Biomedical Research Centre (SLaM BRC) Case Register: current status and
+   recent enhancement of an Electronic Mental Health Record-derived data
+   resource
+SO BMJ OPEN
+VL 6
+IS 3
+AR e008721
+DI 10.1136/bmjopen-2015-008721
+DT Article
+PD 2016
+PY 2016
+AB Purpose The South London and Maudsley National Health Service (NHS)
+   Foundation Trust Biomedical Research Centre (SLaM BRC) Case Register and
+   its Clinical Record Interactive Search (CRIS) application were developed
+   in 2008, generating a research repository of real-time, anonymised,
+   structured and open-text data derived from the electronic health record
+   system used by SLaM, a large mental healthcare provider in southeast
+   London. In this paper, we update this register's descriptive data, and
+   describe the substantial expansion and extension of the data resource
+   since its original development.
+   Participants Descriptive data were generated from the SLaM BRC Case
+   Register on 31 December 2014. Currently, there are over 250000 patient
+   records accessed through CRIS.
+   Findings to date Since 2008, the most significant developments in the
+   SLaM BRC Case Register have been the introduction of natural language
+   processing to extract structured data from open-text fields, linkages to
+   external sources of data, and the addition of a parallel relational
+   database (Structured Query Language) output. Natural language processing
+   applications to date have brought in new and hitherto inaccessible data
+   on cognitive function, education, social care receipt, smoking,
+   diagnostic statements and pharmacotherapy. In addition, through external
+   data linkages, large volumes of supplementary information have been
+   accessed on mortality, hospital attendances and cancer registrations.
+   Future plans Coupled with robust data security and governance
+   structures, electronic health records provide potentially transformative
+   information on mental disorders and outcomes in routine clinical care.
+   The SLaM BRC Case Register continues to grow as a database, with
+   approximately 20000 new cases added each year, in addition to extension
+   of follow-up for existing cases. Data linkages and natural language
+   processing present important opportunities to enhance this type of
+   research resource further, achieving both volume and depth of data.
+   However, research projects still need to be carefully tailored, so that
+   they take into account the nature and quality of the source information.
+RI Stewart, Robert/B-1667-2010; Hayes, Richard/D-2382-2010; Tulloch, Alex/; Callard, Felicity/C-8959-2009; Perera, Gayan/; Dutta, Rina/B-1228-2013; Chang, Chin-Kuo/E-4991-2010; HENDERSON, MAX/; Kadra-Scalzo, Giouliana/G-8346-2017; Jewell, Amelia/; Pritchard, Megan Ruth/; Downs, Johnny/AAC-8287-2021
+OI Stewart, Robert/0000-0002-4435-6397; Hayes, Richard/0000-0003-4453-244X;
+   Tulloch, Alex/0000-0002-4657-6238; Callard,
+   Felicity/0000-0002-5350-1963; Perera, Gayan/0000-0002-3414-303X; Dutta,
+   Rina/0000-0002-5614-8659; Chang, Chin-Kuo/0000-0002-8338-7196;
+   HENDERSON, MAX/0000-0002-1302-0284; Kadra-Scalzo,
+   Giouliana/0000-0003-3182-905X; Jewell, Amelia/0000-0002-0887-2159;
+   Pritchard, Megan Ruth/0000-0001-8872-3614; Downs,
+   Johnny/0000-0002-8061-295X
+ZB 140
+ZA 0
+ZR 0
+TC 400
+ZS 0
+Z8 1
+Z9 416
+SN 2044-6055
+DA 2016-01-01
+UT WOS:000374052300014
+PM 26932138
+ER
+
+PT J
+AU Bescos, Berta
+   Campos, Carlos
+   Tardos, Juan D.
+   Neira, Jose
+TI DynaSLAM II: Tightly-Coupled Multi-Object Tracking and SLAM
+SO IEEE ROBOTICS AND AUTOMATION LETTERS
+VL 6
+IS 3
+BP 5191
+EP 5198
+DI 10.1109/LRA.2021.3068640
+DT Article
+PD JUL 2021
+PY 2021
+AB The assumption of scene rigidity is common in visual SLAM algorithms.
+   However, it limits their applicability in populated real-world
+   environments. Furthermore, most scenarios including autonomous driving,
+   multi-robot collaboration and augmented/virtual reality, require
+   explicit motion information of the surroundings to help with decision
+   making and scene understanding. We present in this paper DynaSLAM II, a
+   visual SLAM system for stereo and RGB-D camera configurations that
+   tightly integrates the multi-object tracking capability. DynaSLAM II
+   makes use of instance semantic segmentation and ORB features to track
+   dynamic objects. The structures of the static scene and the dynamic
+   objects are optimized jointly with the trajectories of both the camera
+   and the moving agents within a novel bundle adjustment proposal. The 3D
+   bounding boxes of the objects are also estimated and loosely optimized
+   within a fixed temporal window. We demonstrate that tracking dynamic
+   objects does not only provide rich clues for scene understanding but can
+   be also beneficial for camera tracking.
+RI Neira Parra, José/F-8887-2013; Bescós Torcal, Berta/; Tardos, Juan/F-9204-2013; Neira, Jose/AAM-6571-2020
+OI Neira Parra, José/0000-0003-0668-977X; Bescós Torcal,
+   Berta/0000-0003-1188-8415; Tardos, Juan/0000-0002-4518-5876; 
+TC 266
+ZA 0
+ZB 1
+ZR 0
+ZS 0
+Z8 30
+Z9 308
+SN 2377-3766
+DA 2021-07-01
+UT WOS:000645056800013
+ER
+
+PT J
+AU Campos, Carlos
+   Elvira, Richard
+   Gomez Rodriguez, Juan J.
+   Montiel, Jose M. M.
+   Tardos, Juan D.
+TI ORB-SLAM3: An Accurate Open-Source Library for Visual, Visual-Inertial,
+   and Multimap SLAM
+SO IEEE TRANSACTIONS ON ROBOTICS
+VL 37
+IS 6
+BP 1874
+EP 1890
+DI 10.1109/TRO.2021.3075644
+DT Article
+PD DEC 2021
+PY 2021
+AB This article presents ORB-SLAM3, the first system able to perform
+   visual, visual-inertial and multimap SLAM with monocular, stereo and
+   RGB-D cameras, using pin-hole and fisheye lens models. The first main
+   novelty is a tightly integrated visual-inertial SLAM system that fully
+   relies on maximum a posteriori (MAP) estimation, even during IMU
+   initialization, resulting in real-time robust operation in small and
+   large, indoor and outdoor environments, being two to ten times more
+   accurate than previous approaches. The second main novelty is a multiple
+   map system relying on a new place recognition method with improved
+   recall that lets ORB-SLAM3 survive to long periods of poor visual
+   information: when it gets lost, it starts a new map that will be
+   seamlessly merged with previous maps when revisiting them. Compared with
+   visual odometry systems that only use information from the last few
+   seconds, ORB-SLAM3 is the first system able to reuse in all the
+   algorithm stages all previous information from high parallax co-visible
+   keyframes, even if they are widely separated in time or come from
+   previous mapping sessions, boosting accuracy. Our experiments show that,
+   in all sensor configurations, ORB-SLAM3 is as robust as the best systems
+   available in the literature and significantly more accurate. Notably,
+   our stereo-inertial SLAM achieves an average accuracy of 3.5 cm in the
+   EuRoC drone and 9 mm under quick hand-held motions in the room of TUM-VI
+   dataset, representative of AR/VR scenarios. For the benefit of the
+   community we make public the source code.
+RI Tardos, Juan/F-9204-2013; Martínez Montiel, José María/A-1197-2012; Gómez Rodríguez, Juan José/ABM-8048-2022
+OI Tardos, Juan/0000-0002-4518-5876; Martínez Montiel, José
+   María/0000-0002-3627-7306; Gómez Rodríguez, Juan
+   José/0000-0002-1201-8692
+ZR 0
+Z8 33
+ZS 0
+ZA 0
+ZB 28
+TC 2605
+Z9 2660
+SN 1552-3098
+EI 1941-0468
+DA 2021-12-10
+UT WOS:000725804900006
+ER
+
+PT J
+AU Tian, Yulun
+   Chang, Yun
+   Arias, Fernando Herrera
+   Nieto-Granda, Carlos
+   How, Jonathan P.
+   Carlone, Luca
+TI Kimera-Multi: Robust, Distributed, Dense Metric-Semantic SLAM for
+   Multi-Robot Systems
+SO IEEE TRANSACTIONS ON ROBOTICS
+VL 38
+IS 4
+BP 2022
+EP 2038
+DI 10.1109/TRO.2021.3137751
+EA JAN 2022
+DT Article
+PD AUG 2022
+PY 2022
+AB Multi-robot simultaneous localization and mapping (SLAM) is a crucial
+   capability to obtain timely situational awareness over large areas.
+   Real-world applications demand multi-robot SLAM systems to be robust to
+   perceptual aliasing and to operate under limited communication
+   bandwidth; moreover, it is desirable for these systems to capture
+   semantic information to enable high-level decision-making and spatial
+   artificial intelligence. This article presents $\mathsf
+   {\text{Kimera-Multi}}$, a multi-robot system that: 1) is robust and
+   capable of identifying and rejecting incorrect inter- and intrarobot
+   loop closures resulting from perceptual aliasing; 2) is fully
+   distributed and only relies on local (peer-to-peer) communication to
+   achieve distributed localization and mapping; and 3) builds a globally
+   consistent metric-semantic 3-D mesh model of the environment in real
+   time, where faces of the mesh are annotated with semantic labels.
+   $\mathsf {\text{Kimera-Multi}}$ is implemented by a team of robots
+   equipped with visual-inertial sensors. Each robot builds a local
+   trajectory estimate and a local mesh using $\mathsf {Kimera}$. When
+   communication is available, robots initiate a distributed place
+   recognition and robust pose graph optimization protocol based on a
+   distributed graduated nonconvexity algorithm. The proposed protocol
+   allows the robots to improve their local trajectory estimates by
+   leveraging inter-robot loop closures while being robust to outliers.
+   Finally, each robot uses its improved trajectory estimate to correct the
+   local mesh using mesh deformation techniques. We demonstrate $\mathsf
+   {\text{Kimera-Multi}}$ in photo-realistic simulations, SLAM benchmarking
+   datasets, and challenging outdoor datasets collected using ground
+   robots. Both real and simulated experiments involve long trajectories
+   (e.g., up to 800 m per robot). The experiments show that $\mathsf
+   {\text{Kimera-Multi}}$: 1) outperforms the state of the art in terms of
+   robustness and accuracy; 2) achieves estimation errors comparable to a
+   centralized SLAM system while being fully distributed; 3) is
+   parsimonious in terms of communication bandwidth; 4) produces accurate
+   metric-semantic 3-D meshes; and 5) is modular and can also be used for
+   standard 3-D reconstruction (i.e., without semantic labels) or for
+   trajectory estimation (i.e., without reconstructing a 3-D mesh).
+OI Nieto-Granda, Carlos/0000-0002-5507-7705; How,
+   Jonathan/0000-0001-8576-1930; Chang, Yun/0000-0002-2829-5256; Tian,
+   Yulun/0000-0002-9017-3022
+TC 199
+ZA 0
+Z8 10
+ZB 0
+ZS 0
+ZR 0
+Z9 238
+SN 1552-3098
+EI 1941-0468
+DA 2022-01-27
+UT WOS:000745456700001
+ER
+
+PT J
+AU Cattaneo, Daniele
+   Vaghi, Matteo
+   Valada, Abhinav
+TI LCDNet: Deep Loop Closure Detection and Point Cloud Registration for
+   LiDAR SLAM
+SO IEEE TRANSACTIONS ON ROBOTICS
+VL 38
+IS 4
+BP 2074
+EP 2093
+DI 10.1109/TRO.2022.3150683
+EA FEB 2022
+DT Article
+PD AUG 2022
+PY 2022
+AB Loop closure detection is an essential component of simultaneous
+   localization and mapping (SLAM) systems, which reduces the drift
+   accumulated over time. Over the years, several deep learning approaches
+   have been proposed to address this task; however, their performance has
+   been subpar compared to handcrafted techniques, especially while dealing
+   with reverse loops. In this article, we introduce the novel loop closure
+   detection network (LCDNet) that effectively detects loop closures in
+   light detection and ranging (LiDAR) point clouds by simultaneously
+   identifying previously visited places and estimating the six degrees of
+   freedom relative transformation between the current scan and the map.
+   LCDNet is composed of a shared encoder, a place recognition head that
+   extracts global descriptors, and a relative pose head that estimates the
+   transformation between two point clouds. We introduce a novel relative
+   pose head based on the unbalanced optimal transport theory that we
+   implement in a differentiable manner to allow for end-to-end training.
+   Extensive evaluations of LCDNet on multiple real-world autonomous
+   driving datasets show that our approach outperforms state-of-the-art
+   loop closure detection and point cloud registration techniques by a
+   large margin, especially while dealing with reverse loops. Moreover, we
+   integrate our proposed loop closure detection approach into a LiDAR SLAM
+   library to provide a complete mapping system and demonstrate the
+   generalization ability using different sensor setup in an unseen city.
+RI Cattaneo, Daniele/LTY-5810-2024; Vaghi, Matteo/; Valada, Abhinav/ABE-8411-2021
+OI Cattaneo, Daniele/0000-0001-6662-5810; Vaghi,
+   Matteo/0000-0003-1093-7270; Valada, Abhinav/0000-0003-4710-3114
+TC 201
+ZS 0
+Z8 7
+ZB 0
+ZR 0
+ZA 0
+Z9 214
+SN 1552-3098
+EI 1941-0468
+DA 2022-03-22
+UT WOS:000764874900001
+ER
+
+PT J
+AU Dai, Weichen
+   Zhang, Yu
+   Li, Ping
+   Fang, Zheng
+   Scherer, Sebastian
+TI RGB-D SLAM in Dynamic Environments Using Point Correlations
+SO IEEE TRANSACTIONS ON PATTERN ANALYSIS AND MACHINE INTELLIGENCE
+VL 44
+IS 1
+BP 373
+EP 389
+DI 10.1109/TPAMI.2020.3010942
+DT Article
+PD JAN 1 2022
+PY 2022
+AB In this paper, a simultaneous localization and mapping (SLAM) method
+   that eliminates the influence of moving objects in dynamic environments
+   is proposed. This method utilizes the correlation between map points to
+   separate points that are part of the static scene and points that are
+   part of different moving objects into different groups. A sparse graph
+   is first created using Delaunay triangulation from all map points. In
+   this graph, the vertices represent map points, and each edge represents
+   the correlation between adjacent points. If the relative position
+   between two points remains consistent over time, there is correlation
+   between them, and they are considered to be moving together rigidly. If
+   not, they are considered to have no correlation and to be in separate
+   groups. After the edges between the uncorrelated points are removed
+   during point-correlation optimization, the remaining graph separates the
+   map points of the moving objects from the map points of the static
+   scene. The largest group is assumed to be the group of reliable static
+   map points. Finally, motion estimation is performed using only these
+   points. The proposed method was implemented for RGB-D sensors, evaluated
+   with a public RGB-D benchmark, and tested in several additional
+   challenging environments. The experimental results demonstrate that
+   robust and accurate performance can be achieved by the proposed SLAM
+   method in both slightly and highly dynamic environments. Compared with
+   other state-of-the-art methods, the proposed method can provide
+   competitive accuracy with good real-time performance.
+OI dai, weichen/0000-0002-5019-2755; Fang, Zheng/0000-0003-3887-3141;
+   Scherer, Sebastian/0000-0002-8373-4688; Zhang, Yu/0000-0002-0043-4904
+ZS 0
+ZR 0
+Z8 24
+ZB 0
+TC 194
+ZA 0
+Z9 225
+SN 0162-8828
+EI 1939-3539
+DA 2022-01-01
+UT WOS:000728561300027
+PM 32750826
+ER
+
+PT J
+AU Placed, Julio A.
+   Strader, Jared
+   Carrillo, Henry
+   Atanasov, Nikolay
+   Indelman, Vadim
+   Carlone, Luca
+   Castellanos, Jose A.
+TI A Survey on Active Simultaneous Localization and Mapping: State of the
+   Art and New Frontiers
+SO IEEE TRANSACTIONS ON ROBOTICS
+VL 39
+IS 3
+BP 1686
+EP 1705
+DI 10.1109/TRO.2023.3248510
+EA MAR 2023
+DT Article
+PD JUN 2023
+PY 2023
+AB Active Simultaneous Localization and Mapping (SLAM) is the problem of
+   planning and controlling the motion of a robot to build the most
+   accurate and complete model of the surrounding environment. Since the
+   first foundational work in active perception appeared, more than three
+   decades ago, this field has received increasing attention across
+   different scientific communities. This has brought about many different
+   approaches and formulations, and makes a review of the current trends
+   necessary and extremely valuable for both new and experienced
+   researchers. In this work, we survey the state-of-the-art in active SLAM
+   and take an in-depth look at the open challenges that still require
+   attention to meet the needs of modern applications. After providing a
+   historical perspective, we present a unified problem formulation and
+   review the well-established modular solution scheme, which decouples the
+   problem into three stages that identify, select, and execute potential
+   navigation actions. We then analyze alternative approaches, including
+   belief-space planning and deep reinforcement learning techniques, and
+   review related work on multi-robot coordination. The manuscript
+   concludes with a discussion of new research directions, addressing
+   reproducible research, active spatial perception, and practical
+   applications, among other topics.
+RI Indelman, Vadim/ODJ-0807-2025; Atanasov, Nikolay/; Placed, Julio A/; Castellanos Gómez, José Ángel/P-5134-2017
+OI Atanasov, Nikolay/0000-0003-0272-7580; Placed, Julio
+   A/0000-0002-1361-9529; Castellanos Gómez, José Ángel/0000-0001-5977-8720
+ZA 0
+ZR 0
+ZB 1
+TC 236
+ZS 0
+Z8 9
+Z9 261
+SN 1552-3098
+EI 1941-0468
+DA 2023-04-07
+UT WOS:000953342900001
+ER
+
+PT J
+AU Yin, Jie
+   Li, Ang
+   Li, Tao
+   Yu, Wenxian
+   Zou, Danping
+TI M2DGR: A Multi-Sensor and Multi-Scenario SLAM Dataset for Ground Robots
+SO IEEE ROBOTICS AND AUTOMATION LETTERS
+VL 7
+IS 2
+BP 2266
+EP 2273
+DI 10.1109/LRA.2021.3138527
+DT Article
+PD APR 2022
+PY 2022
+AB We introduce M2DGR: a novel large-scale dataset collected by a ground
+   robot with a full sensor-suite including six fish-eye and one
+   sky-pointing RGB cameras, an infrared camera, an event camera, a
+   Visual-Inertial Sensor (VI-sensor), an inertial measurement unit (IMU),
+   a LiDAR, a consumer-grade Global Navigation Satellite System (GNSS)
+   receiver and a GNSS-IMU navigation system with real-time kinematic (RTK)
+   signals. All those sensors were well-calibrated and synchronized, and
+   their data were recorded simultaneously. The ground truth trajectories
+   were obtained by the motion capture device, a laser 3D tracker, and an
+   RTK receiver. The dataset comprises 36 sequences (about 1 TB) captured
+   in diverse scenarios including both indoor and outdoor environments. We
+   evaluate state-of-the-art SLAM algorithms on M2DGR. Results show that
+   existing solutions perform poorly in some scenarios. For the benefit of
+   the research community, we make the dataset and tools public.
+RI jie, yin/KHV-3913-2024; jie, yin/KHV-3913-2024; Li, Ang/; Yu, wx/KRQ-8572-2024
+OI jie, yin/0000-0003-2452-9374; jie, yin/0000-0003-4388-3600; Li,
+   Ang/0000-0001-6158-0617; 
+ZA 0
+ZS 0
+TC 245
+Z8 32
+ZB 2
+ZR 0
+Z9 283
+SN 2377-3766
+DA 2022-02-19
+UT WOS:000748560800044
+ER
+
+PT J
+AU Yang, Shichao
+   Scherer, Sebastian
+TI CubeSLAM: Monocular 3-D Object SLAM
+SO IEEE TRANSACTIONS ON ROBOTICS
+VL 35
+IS 4
+BP 925
+EP 938
+DI 10.1109/TRO.2019.2909168
+DT Article
+PD AUG 2019
+PY 2019
+AB In this paper, we present a method for single image three-dimensional
+   (3-D) cuboid object detection and multiview object simultaneous
+   localization and mapping in both static and dynamic environments, and
+   demonstrate that the two parts can improve each other. First, for single
+   image object detection, we generate high-quality cuboid proposals from
+   two-dimensional (2-D) bounding boxes and vanishing points sampling. The
+   proposals are further scored and selected based on the alignment with
+   image edges. Second, multiview bundle adjustment with new object
+   measurements is proposed to jointly optimize poses of cameras, objects,
+   and points. Objects can provide long-range geometric and scale
+   constraints to improve camera pose estimation and reduce monocular
+   drift. Instead of treating dynamic regions as outliers, we utilize
+   object representation and motion model constraints to improve the camera
+   pose estimation. The 3-D detection experiments on SUN RGBD and KITTI
+   show better accuracy and robustness over existing approaches. On the
+   public TUM, KITTI odometry and our own collected datasets, our SLAM
+   method achieves the state-of-the-artmonocular camera pose estimation and
+   at the same time, improves the 3-D object detection accuracy.
+OI Scherer, Sebastian/0000-0002-8373-4688
+ZA 0
+Z8 6
+TC 299
+ZS 0
+ZB 2
+ZR 0
+Z9 318
+SN 1552-3098
+EI 1941-0468
+DA 2019-08-01
+UT WOS:000480360700009
+ER
+
+PT J
+AU Mur-Artal, Raul
+   Tardos, Juan D.
+TI Visual-Inertial Monocular SLAM With Map Reuse
+SO IEEE ROBOTICS AND AUTOMATION LETTERS
+VL 2
+IS 2
+BP 796
+EP 803
+DI 10.1109/LRA.2017.2653359
+DT Article
+PD APR 2017
+PY 2017
+AB In recent years there have been excellent results in visual-inertial
+   odometry techniques, which aim to compute the incremental motion of the
+   sensor with high accuracy and robustness. However, these approaches lack
+   the capability to close loops and trajectory estimation accumulates
+   drift even if the sensor is continually revisiting the same place. In
+   this letter, we present a novel tightly coupled visual-inertial
+   simultaneous localization and mapping system that is able to close loops
+   and reuse its map to achieve zero-drift localization in already mapped
+   areas. While our approach can be applied to any camera configuration, we
+   address here the most general problem of a monocular camera, with its
+   well-known scale ambiguity. We also propose a novel IMU initialization
+   method, which computes the scale, the gravity direction, the velocity,
+   and gyroscope and accelerometer biases, in a few seconds with high
+   accuracy. We test our system in the 11 sequences of a recent
+   micro-aerial vehicle public dataset achieving a typical scale factor
+   error of 1% and centimeter precision. We compare to the state-of-the-art
+   in visual-inertial odometry in sequences with revisiting, proving the
+   better accuracy of our method due to map reuse and no drift
+   accumulation.
+RI Mur-Artal, Raul/; Tardos, Juan/F-9204-2013
+OI Mur-Artal, Raul/0000-0003-2026-5092; Tardos, Juan/0000-0002-4518-5876
+TC 623
+ZS 0
+ZB 5
+ZR 0
+Z8 81
+ZA 0
+Z9 787
+SN 2377-3766
+DA 2017-04-01
+UT WOS:000413736600055
+ER
+
+PT J
+AU Gong, Liang
+   Gao, Bishu
+   Sun, Yefeng
+   Zhang, Wei
+   Lin, Gengjie
+   Zhang, Zekai
+   Li, Yanming
+   Liu, Chengliang
+TI preciseSLAM: Robust, Real-Time,LiDAR-Inertial-Ultrasonic
+   Tightly-CoupledSLAM With Ultraprecise Positioningfor Plant Factories
+SO IEEE TRANSACTIONS ON INDUSTRIAL INFORMATICS
+VL 20
+IS 6
+BP 8818
+EP 8827
+DI 10.1109/TII.2024.3361092
+EA MAR 2024
+DT Article
+PD JUN 2024
+PY 2024
+AB In a GPS-hindered indoor environment, precise positioning is a challenge
+   for mobile robots that perform accurate operations. For instance, during
+   ridge-raising operations in plant factories, robots require positioning
+   accuracy upto 5 cm, which is a pending issue in industry. To address
+   this problem, we propose a ultraprecise simultaneous localization and
+   mapping (SLAM) positioning method, namely, preciseSLAM, which tightly
+   couples LiDAR, inertial measurement unit (IMU), and ultrasonic sensors
+   to achieve ultraprecision, robustness, and real-time positioning
+   performance. First, the preciseSLAM framework is established by fusing
+   multimodal data from LiDAR, IMU, and ultrasonic sensors. Second, to
+   effectively reduce naive SLAM positioning drift after long-term
+   operation, a confidence zone optimization method is proposed for
+   ultrasonic global positioning information. Finally, a factor graph
+   optimization algorithm is developed to tightly couple four preciseSLAM
+   factors, i.e., LiDAR odometry, IMU odometry, loop closure, and the
+   specific ultrasonic global positioning factor. The proposed method
+   effectively addresses the challenges in plant factory environments and
+   can provide reliable and accurate positioning for intelligent robots.
+   Experimental results demonstrate that preciseSLAM achieves a remarkable
+   positioning accuracy of 5.4 cm in the indoor environment inside a plant
+   factory. Compared with that of existing methods, preciseSLAM exhibits
+   ultraprecision, superior robustness, and real-time performance.
+   preciseSLAM provides a general-purpose positioning and navigation
+   solution for robots in large-scale plant factories, which is among the
+   very few methods that can deal with precise indoor positioning.
+RI LI, Yanming/; Lin, Gengjie/; GONG, Liang/; Sun, Yefeng/; 张, 泽楷/; Gao, Bishu/; Zhang, Wei/OGO-7585-2025; Liu, Chengliang/CAF-8032-2022
+OI LI, Yanming/0000-0001-7725-2431; Lin, Gengjie/0009-0007-6988-8422; GONG,
+   Liang/0000-0003-0265-1192; Sun, Yefeng/0000-0003-1181-1450; 张,
+   泽楷/0009-0007-6496-1969; Gao, Bishu/0009-0002-9449-3071; Zhang,
+   Wei/0000-0002-1614-1786; 
+ZR 0
+TC 74
+Z8 1
+ZB 17
+ZS 1
+ZA 0
+Z9 76
+SN 1551-3203
+EI 1941-0050
+DA 2024-04-04
+UT WOS:001193832500001
+ER
+
+PT J
+AU Jin, Sheng
+   Wang, Xinming
+   Meng, Qinghao
+TI Spatial memory-augmented visual navigation based on hierarchical deep
+   reinforcement learning in unknown environments
+SO KNOWLEDGE-BASED SYSTEMS
+VL 285
+AR 111358
+DI 10.1016/j.knosys.2023.111358
+EA JAN 2024
+DT Article
+PD FEB 15 2024
+PY 2024
+AB Visual navigation in unknown environments poses significant challenges
+   due to the presence of many obstacles and low-texture scenes. These
+   factors may cause frequent collisions and tracking failure of
+   feature-based visual Simultaneous Localization and Mapping (vSLAM). To
+   avoid these issues, this paper proposes a spatial memoryaugmented visual
+   navigation system that combines a vSLAM module, a conventional global
+   planner module, and a Hierarchical Reinforcement Learning (HRL)-based
+   local planner module. Firstly, a real-time vSLAM named Salient-SLAM is
+   proposed to augment the performance of visual navigation. Salient-SLAM
+   creates a navigation mapping thread by combining a saliency prediction
+   model to build a navigation map that categorizes environmental regions
+   as occupied, explored, or noticeable. Spatial memory that contains
+   spatial abstraction and saliency information of the environment can be
+   further formed by encoding navigation maps, which helps the agent
+   determine an optimal path towards its destination. An open-sourced
+   saliency dataset is proposed to train the saliency prediction model by
+   mimicking the visual attention mechanism. Secondly, a HRL method is
+   proposed to automatically decompose local planning into a high-level
+   policy selector and several low-level policies, where the latter
+   produces actions to interact with the environment. We maximize entropy
+   and minimize option correlation in learning low-level policies, aiming
+   at acquiring diverse and independent behaviors. The simulation results
+   show that the proposed HRL method outperforms competitive baselines by
+   6.29-10.85 % on Success Rate (SR) and 3.87-11.1 % on Success weighted by
+   Path Length (SPL) metrics. By incorporating the spatial memory, SR, and
+   SPL metrics can be augmented by an average of 9.85 % and 10.89 %,
+   respectively.
+RI Wang, Xinming/A-7388-2014; Wang, Xinming/; Jin, Sheng/HJZ-9106-2023
+OI Wang, Xinming/0009-0001-9111-4817; Jin, Sheng/0000-0002-9532-4272
+ZB 4
+ZA 0
+Z8 2
+ZR 0
+TC 63
+ZS 0
+Z9 66
+SN 0950-7051
+EI 1872-7409
+DA 2024-02-07
+UT WOS:001153457400001
+ER
+
+PT J
+AU Herzog, Veronika A.
+   Reichholf, Brian
+   Neumann, Tobias
+   Rescheneder, Philipp
+   Bhat, Pooja
+   Burkard, Thomas R.
+   Wlotzka, Wiebke
+   von Haeseler, Arndt
+   Zuber, Johannes
+   Ameres, Stefan L.
+TI Thiol-linked alkylation of RNA to assess expression dynamics
+SO NATURE METHODS
+VL 14
+IS 12
+BP 1198
+EP +
+DI 10.1038/NMETH.4435
+DT Article
+PD DEC 2017
+PY 2017
+AB Gene expression profiling by high-throughput sequencing reveals
+   qualitative and quantitative changes in RN A species at steady state but
+   obscures the intracellular dynamics of RN A transcription, processing
+   and decay. We developed thiol(SH)-linked alkylation for the metabolic
+   sequencing of RN A (SLAM seq), an orthogonal-chemistry-based RNA
+   sequencing technology that detects 4-thiouridine (s4U) incorporation in
+   RN A species at single-nucleotide resolution. In combination with
+   well-established metabolic RN A labeling protocols and coupled to
+   standard, low-input, high-throughput RNA sequencing methods, SLAM seq
+   enabled rapid access to RNA-polymerase-II-dependent gene expression
+   dynamics in the context of total RNA. We validated the method in mouse
+   embryonic stem cells by showing that the RNA-polymeraseII -dependent
+   transcriptional output scaled with Oct4/Sox2/Nanog-defined enhancer
+   activity, and we provide quantitative and mechanistic evidence for
+   transcript-specific RNA turnover mediated by post-transcriptional gene
+   regulatory pathways initiated by microRNAs and N6-methyladenosine. SLAM
+   seq facilitates the dissection of fundamental mechanisms that control
+   gene expression in an accessible, cost-effective and scalable manner.
+RI Neumann, Tobias/; von Haeseler, Arndt/HCI-9958-2022; Ameres, Stefan L/B-4046-2012; Zuber, Johannes/E-7517-2011; Burkard, Thomas/; Bhat, Pooja/
+OI Neumann, Tobias/0000-0003-3908-4224; Ameres, Stefan
+   L/0000-0002-8248-3098; Zuber, Johannes/0000-0001-8810-6835; Burkard,
+   Thomas/0000-0002-0884-2929; Bhat, Pooja/0000-0003-4969-4974
+ZB 345
+ZS 1
+Z8 7
+TC 430
+ZA 0
+ZR 0
+Z9 519
+SN 1548-7091
+EI 1548-7105
+DA 2017-12-01
+UT WOS:000416604800025
+PM 28945705
+ER
+
+PT J
+AU Whelan, Thomas
+   Salas-Moreno, Renato F.
+   Glocker, Ben
+   Davison, Andrew J.
+   Leutenegger, Stefan
+TI ElasticFusion: Real-time dense SLAM and light source estimation
+SO INTERNATIONAL JOURNAL OF ROBOTICS RESEARCH
+VL 35
+IS 14
+SI SI
+BP 1697
+EP 1716
+DI 10.1177/0278364916669237
+DT Article; Proceedings Paper
+PD DEC 2016
+PY 2016
+AB We present a novel approach to real-time dense visual simultaneous
+   localisation and mapping. Our system is capable of capturing
+   comprehensive dense globally consistent surfel-based maps of room scale
+   environments and beyond explored using an RGB-D camera in an incremental
+   online fashion, without pose graph optimization or any post-processing
+   steps. This is accomplished by using dense frame-to-model camera
+   tracking and windowed surfel-based fusion coupled with frequent model
+   refinement through non-rigid surface deformations. Our approach applies
+   local model-to-model surface loop closure optimizations as often as
+   possible to stay close to the mode of the map distribution, while
+   utilizing global loop closure to recover from arbitrary drift and
+   maintain global consistency. In the spirit of improving map quality as
+   well as tracking accuracy and robustness, we furthermore explore a novel
+   approach to real-time discrete light source detection. This technique is
+   capable of detecting numerous light sources in indoor environments in
+   real-time as a user handheld camera explores the scene. Absolutely no
+   prior information about the scene or number of light sources is
+   required. By making a small set of simple assumptions about the
+   appearance properties of the scene our method can incrementally estimate
+   both the quantity and location of multiple light sources in the
+   environment in an online fashion. Our results demonstrate that our
+   technique functions well in many different environments and lighting
+   configurations. We show that this enables (a) more realistic augmented
+   reality rendering; (b) a richer understanding of the scene beyond pure
+   geometry and; (c) more accurate and robust photometric tracking.
+CT 11th Conference on Robotics - Science and Systems (RSS)
+CY JUL, 2015
+CL Sapienza Univ, Rome, ITALY
+HO Sapienza Univ
+RI Glocker, Ben/MNO-6603-2025
+ZB 7
+ZA 0
+Z8 30
+ZS 1
+TC 552
+ZR 0
+Z9 622
+SN 0278-3649
+EI 1741-3176
+DA 2016-12-01
+UT WOS:000391850700003
+ER
+
+PT J
+AU Vidal, Antoni Rosinol
+   Rebecq, Henri
+   Horstschaefer, Timo
+   Scaramuzza, Davide
+TI Ultimate SLAM? Combining Events, Images, and IMU for Robust Visual SLAM
+   in HDR and High-Speed Scenarios
+SO IEEE ROBOTICS AND AUTOMATION LETTERS
+VL 3
+IS 2
+BP 994
+EP 1001
+DI 10.1109/LRA.2018.2793357
+DT Article
+PD APR 2018
+PY 2018
+AB Event cameras are bioinspired vision sensors that output pixel-level
+   brightness changes instead of standard intensity frames. These cameras
+   do not suffer from motion blur and have a very high dynamic range, which
+   enables them to provide reliable visual information during high-speed
+   motions or in scenes characterized by high dynamic range. However, event
+   cameras output only little information when the amount of motion is
+   limited, such as in the case of almost still motion. Conversely,
+   standard cameras provide instant and rich information about the
+   environment most of the time (in low-speed and good lighting scenarios),
+   but they fail severely in case of fast motions, or difficult lighting
+   such as high dynamic range or low light scenes. In this letter, we
+   present the first state estimation pipeline that leverages the
+   complementary advantages of these two sensors by fusing in a tightly
+   coupled manner events, standard frames, and inertial measurements. We
+   show on the publicly available Event Camera Dataset that our hybrid
+   pipeline leads to an accuracy improvement of 130% over event-only
+   pipelines, and 85% over standard-frames-only visual-inertial systems,
+   while still being computationally tractable. Furthermore, we use our
+   pipeline to demonstrate-to the best of our knowledge-the first
+   autonomous quadrotor flight using an event camera for state estimation,
+   unlocking flight scenarios that were not reachable with traditional
+   visual-inertial odometry, such as low-light environments and high
+   dynamic range scenes.
+RI Rebecq, Henri/; Scaramuzza, Davide/; Vidal, Antoni/AAO-4321-2021; Horstschäfer, Timo/
+OI Rebecq, Henri/0000-0002-6577-9735; Scaramuzza,
+   Davide/0000-0002-3831-6778; Horstschäfer, Timo/0000-0003-4085-0870
+ZS 0
+ZB 7
+TC 405
+ZA 0
+ZR 0
+Z8 21
+Z9 469
+SN 2377-3766
+DA 2018-12-28
+UT WOS:000424646100020
+ER
+
+PT J
+AU Liao, Yiyi
+   Xie, Jun
+   Geiger, Andreas
+TI KITTI-360: A Novel Dataset and Benchmarks for Urban Scene Understanding
+   in 2D and 3D
+SO IEEE TRANSACTIONS ON PATTERN ANALYSIS AND MACHINE INTELLIGENCE
+VL 45
+IS 3
+BP 3292
+EP 3310
+DI 10.1109/TPAMI.2022.3179507
+DT Article
+PD MAR 1 2023
+PY 2023
+AB For the last few decades, several major subfields of artificial
+   intelligence including computer vision, graphics, and robotics have
+   progressed largely independently from each other. Recently, however, the
+   community has realized that progress towards robust intelligent systems
+   such as self-driving cars requires a concerted effort across the
+   different fields. This motivated us to develop KITTI-360, successor of
+   the popular KITTI dataset. KITTI-360 is a suburban driving dataset which
+   comprises richer input modalities, comprehensive semantic instance
+   annotations and accurate localization to facilitate research at the
+   intersection of vision, graphics and robotics. For efficient annotation,
+   we created a tool to label 3D scenes with bounding primitives and
+   developed a model that transfers this information into the 2D image
+   domain, resulting in over 150k images and 1B 3D points with coherent
+   semantic instance annotations across 2D and 3D. Moreover, we established
+   benchmarks and baselines for several tasks relevant to mobile
+   perception, encompassing problems from computer vision, graphics, and
+   robotics on the same dataset, e.g., semantic scene understanding, novel
+   view synthesis and semantic SLAM. KITTI-360 will enable progress at the
+   intersection of these research areas and thus contribute towards solving
+   one of today's grand challenges: the development of fully autonomous
+   self-driving systems.
+ZB 5
+TC 485
+ZA 0
+Z8 11
+ZS 0
+ZR 0
+Z9 520
+SN 0162-8828
+EI 1939-3539
+DA 2023-05-24
+UT WOS:000966831200001
+PM 35648872
+ER
+
+PT J
+AU Forster, Christian
+   Zhang, Zichao
+   Gassner, Michael
+   Werlberger, Manuel
+   Scaramuzza, Davide
+TI SVO: Semidirect Visual Odometry for Monocular and Multicamera Systems
+SO IEEE TRANSACTIONS ON ROBOTICS
+VL 33
+IS 2
+BP 249
+EP 265
+DI 10.1109/TRO.2016.2623335
+DT Article
+PD APR 2017
+PY 2017
+AB Direct methods for visual odometry (VO) have gained popularity for their
+   capability to exploit information from all intensity gradients in the
+   image. However, low computational speed as well as missing guarantees
+   for optimality and consistency are limiting factors of direct methods,
+   in which established feature-based methods succeed instead. Based on
+   these considerations, we propose a semidirect VO (SVO) that uses direct
+   methods to track and triangulate pixels that are characterized by high
+   image gradients, but relies on proven feature-based methods for joint
+   optimization of structure and motion. Together with a robust
+   probabilistic depth estimation algorithm, this enables us to efficiently
+   track pixels lying on weak corners and edges in environments with little
+   or high-frequency texture. We further demonstrate that the algorithm can
+   easily be extended to multiple cameras, to track edges, to include
+   motion priors, and to enable the use of very large field of view
+   cameras, such as fisheye and catadioptric ones. Experimental evaluation
+   on benchmark datasets shows that the algorithm is significantly faster
+   than the state of the art while achieving highly competitive accuracy.
+OI Zhang, Zichao/0000-0002-6526-0706; Scaramuzza,
+   Davide/0000-0002-3831-6778
+ZR 0
+ZS 0
+Z8 67
+ZB 4
+TC 713
+ZA 0
+Z9 858
+SN 1552-3098
+EI 1941-0468
+DA 2017-04-01
+UT WOS:000399348900001
+ER
+
+PT J
+AU Liu, Wen-Tao
+   Zhang, A-Man
+   Miao, Xu-Hong
+   Ming, Fu-Ren
+   Liu, Yun-Long
+TI Investigation of hydrodynamics of water impact and tail slamming of
+   high-speed water entry with a novel immersed boundary method
+SO JOURNAL OF FLUID MECHANICS
+VL 958
+AR A42
+DI 10.1017/jfm.2023.120
+DT Article
+PD MAR 9 2023
+PY 2023
+AB High-speed water entry is a transient hydrodynamic process that is
+   accompanied by strongly compressible flow, free surface splash, cavity
+   evolution and other nonlinear hydrodynamic phenomena. To address these
+   problems, a novel fluid-structure interaction (FSI) scheme based on the
+   immersed boundary method is proposed which is suitable for strongly
+   compressible multiphase flows. In this scheme, considering the
+   multiphase interfaces at the immersed boundary, an improved immersed
+   boundary method for effectively suppressing the non-physical force
+   oscillation is proposed. Additionally, a quaternion-based six degrees of
+   freedom motion system is used to describe rigid body motion, and the
+   multiphase flow Eulerian finite element method is applied as the fluid
+   solver. Using analytical solutions, experimental data and literature
+   data, the accuracy and robustness of the FSI scheme are validated.
+   Finally, the high-speed water entry of the slender body with different
+   noses is investigated, and the hydrodynamic loads including the axial
+   and normal drag forces and the bending moment are extensively discussed.
+   The hydrodynamic load and motion trajectory are determined by the nose
+   configuration. The tail slamming phenomenon is the primary focus, and it
+   is revealed that its formation is primarily related to the pitch moment
+   formed at the stage of crossing the free surface. Tail slamming also
+   causes violent impact loads, especially bending moments, which may cause
+   slender projectiles to break off. Finally, to combine the features of
+   the flat and hemispherical noses, the water entry of the projectile with
+   a truncated hemispherical nose is simulated and discussed.
+RI Liu, Wentao/GWM-7917-2022; Ming, Fu-Ren/I-2831-2016; Liu, Yunlong/LMN-8158-2024
+OI Liu, Wentao/0000-0002-8741-6118; Ming, Fu-Ren/0000-0002-0440-8113; 
+Z8 20
+ZA 0
+TC 135
+ZR 0
+ZB 0
+ZS 0
+Z9 155
+SN 0022-1120
+EI 1469-7645
+DA 2023-03-09
+UT WOS:000946218500001
+ER
+
+PT J
+AU Mueggler, Elias
+   Rebecq, Henri
+   Gallego, Guillermo
+   Delbruck, Tobi
+   Scaramuzza, Davide
+TI The event-camera dataset and simulator: Event-based data for pose
+   estimation, visual odometry, and SLAM
+SO INTERNATIONAL JOURNAL OF ROBOTICS RESEARCH
+VL 36
+IS 2
+BP 142
+EP 149
+DI 10.1177/0278364917691115
+DT Article
+PD FEB 2017
+PY 2017
+AB New vision sensors, such as the dynamic and active-pixel vision sensor
+   (DAVIS), incorporate a conventional global-shutter camera and an
+   event-based sensor in the same pixel array. These sensors have great
+   potential for high-speed robotics and computer vision because they allow
+   us to combine the benefits of conventional cameras with those of
+   event-based sensors: low latency, high temporal resolution, and very
+   high dynamic range. However, new algorithms are required to exploit the
+   sensor characteristics and cope with its unconventional output, which
+   consists of a stream of asynchronous brightness changes (called events)
+   and synchronous grayscale frames. For this purpose, we present and
+   release a collection of datasets captured with a DAVIS in a variety of
+   synthetic and real environments, which we hope will motivate research on
+   new algorithms for high-speed and high-dynamic-range robotics and
+   computer-vision applications. In addition to global-shutter intensity
+   images and asynchronous events, we provide inertial measurements and
+   ground-truth camera poses from a motion-capture system. The latter
+   allows comparing the pose accuracy of ego-motion estimation algorithms
+   quantitatively. All the data are released both as standard text files
+   and binary files (i.e. rosbag). This paper provides an overview of the
+   available data and describes a simulator that we release open-source to
+   create synthetic event-camera data.
+RI Gallego, Guillermo/I-7131-2012; Scaramuzza, Davide/
+OI Gallego, Guillermo/0000-0002-2672-9241; Scaramuzza,
+   Davide/0000-0002-3831-6778
+Z8 16
+ZR 0
+ZB 9
+ZS 0
+TC 493
+ZA 0
+Z9 554
+SN 0278-3649
+EI 1741-3176
+DA 2017-05-03
+UT WOS:000399558300002
+ER
+
+PT J
+AU Aslan, Muhammet Fatih
+   Durdu, Akif
+   Sabanci, Kadir
+   Ropelewska, Ewa
+   Gueltekin, Seyfettin Sinan
+TI A Comprehensive Survey of the Recent Studies with UAV for Precision
+   Agriculture in Open Fields and Greenhouses
+SO APPLIED SCIENCES-BASEL
+VL 12
+IS 3
+AR 1047
+DI 10.3390/app12031047
+DT Article
+PD FEB 2022
+PY 2022
+AB The increasing world population makes it necessary to fight challenges
+   such as climate change and to realize production efficiently and
+   quickly. However, the minimum cost, maximum income, environmental
+   pollution protection and the ability to save water and energy are all
+   factors that should be taken into account in this process. The use of
+   information and communication technologies (ICTs) in agriculture to meet
+   all of these criteria serves the purpose of precision agriculture. As
+   unmanned aerial vehicles (UAVs) can easily obtain real-time data, they
+   have a great potential to address and optimize solutions to the problems
+   faced by agriculture. Despite some limitations, such as the battery,
+   load, weather conditions, etc., UAVs will be used frequently in
+   agriculture in the future because of the valuable data that they obtain
+   and their efficient applications. According to the known literature,
+   UAVs have been carrying out tasks such as spraying, monitoring, yield
+   estimation, weed detection, etc. In recent years, articles related to
+   agricultural UAVs have been presented in journals with high impact
+   factors. Most precision agriculture applications with UAVs occur in
+   outdoor environments where GPS access is available, which provides more
+   reliable control of the UAV in both manual and autonomous flights. On
+   the other hand, there are almost no UAV-based applications in
+   greenhouses where all-season crop production is available. This paper
+   emphasizes this deficiency and provides a comprehensive review of the
+   use of UAVs for agricultural tasks and highlights the importance of
+   simultaneous localization and mapping (SLAM) for a UAV solution in the
+   greenhouse.
+RI ASLAN, Muhammet Fatih/V-8019-2017; Ropelewska, Ewa/R-2482-2018; SABANCI, Kadir/; Durdu, Akif/AAQ-4344-2020
+OI ASLAN, Muhammet Fatih/0000-0001-7549-0137; Ropelewska,
+   Ewa/0000-0001-8891-236X; SABANCI, Kadir/0000-0003-0238-9606; Durdu,
+   Akif/0000-0002-5611-2322
+ZB 28
+ZR 0
+ZA 0
+Z8 10
+ZS 2
+TC 155
+Z9 187
+EI 2076-3417
+DA 2022-03-05
+UT WOS:000759872700001
+ER
+
+PT J
+AU Lu, Yuncheng
+   Xue, Zhucun
+   Xia, Gui-Song
+   Zhang, Liangpei
+TI A survey on vision-based UAV navigation
+SO GEO-SPATIAL INFORMATION SCIENCE
+VL 21
+IS 1
+SI SI
+BP 21
+EP 32
+DI 10.1080/10095020.2017.1420509
+DT Article
+PD 2018
+PY 2018
+AB Research on unmanned aerial vehicles (UAV) has been increasingly popular
+   in the past decades, and UAVs have been widely used in industrial
+   inspection, remote sensing for mapping & surveying, rescuing, and so on.
+   Nevertheless, the limited autonomous navigation capability severely
+   hampers the application of UAVs in complex environments, such as
+   GPS-denied areas. Previously, researchers mainly focused on the use of
+   laser or radar sensors for UAV navigation. With the rapid development of
+   computer vision, vision-based methods, which utilize cheaper and more
+   flexible visual sensors, have shown great advantages in the field of UAV
+   navigation. The purpose of this article is to present a comprehensive
+   literature review of the vision-based methods for UAV navigation.
+   Specifically on visual localization and mapping, obstacle avoidance and
+   path planning, which compose the essential parts of visual navigation.
+   Furthermore, throughout this article, we will have an insight into the
+   prospect of the UAV navigation and the challenges to be faced.
+RI Xia, Gui-Song/HII-9232-2022; Zhang, Liangpei/ADI-7616-2022
+OI Xia, Gui-Song/0000-0001-7660-6090; 
+ZR 0
+ZA 0
+Z8 19
+TC 314
+ZS 1
+ZB 5
+Z9 383
+SN 1009-5020
+EI 1993-5153
+DA 2018-01-01
+UT WOS:000433052500004
+ER
+
+PT J
+AU Carlevaris-Bianco, Nicholas
+   Ushani, Arash K.
+   Eustice, Ryan M.
+TI University of Michigan North Campus long-term vision and lidar dataset
+SO INTERNATIONAL JOURNAL OF ROBOTICS RESEARCH
+VL 35
+IS 9
+BP 1023
+EP 1035
+DI 10.1177/0278364915614638
+DT Article
+PD AUG 2016
+PY 2016
+AB This paper documents a large scale, long-term autonomy dataset for
+   robotics research collected on the University of Michigan's North
+   Campus. The dataset consists of omnidirectional imagery, 3D lidar,
+   planar lidar, GPS, and proprioceptive sensors for odometry collected
+   using a Segway robot. The dataset was collected to facilitate research
+   focusing on long-term autonomous operation in changing environments. The
+   dataset is composed of 27 sessions spaced approximately biweekly over
+   the course of 15 months. The sessions repeatedly explore the campus,
+   both indoors and outdoors, on varying trajectories, and at different
+   times of the day across all four seasons. This allows the dataset to
+   capture many challenging elements including: moving obstacles (e.g.
+   pedestrians, bicyclists and cars), changing lighting, varying viewpoint,
+   seasonal and weather changes (e.g. falling leaves and snow), and
+   long-term structural changes caused by construction projects. To further
+   facilitate research, we also provide ground-truth pose for all sessions
+   in a single frame of reference.
+ZA 0
+TC 432
+Z8 18
+ZR 0
+ZS 0
+ZB 0
+Z9 486
+SN 0278-3649
+EI 1741-3176
+DA 2016-08-01
+UT WOS:000380936500001
+ER
+
+PT J
+AU Zheng, Chunran
+   Xu, Wei
+   Zou, Zuhao
+   Hua, Tong
+   Yuan, Chongjian
+   He, Dongjiao
+   Zhou, Bingyang
+   Liu, Zheng
+   Lin, Jiarong
+   Zhu, Fangcheng
+   Ren, Yunfan
+   Wang, Rong
+   Meng, Fanle
+   Zhang, Fu
+TI FAST-LIVO2: Fast, Direct LiDAR-Inertial-Visual Odometry
+SO IEEE TRANSACTIONS ON ROBOTICS
+VL 41
+BP 326
+EP 346
+DI 10.1109/TRO.2024.3502198
+DT Article
+PD 2025
+PY 2025
+AB This paper presents FAST-LIVO2, a fast and direct LiDAR-inertial-visual
+   odometry framework designed for accurate and robust state estimation in
+   SLAM tasks, enabling real-time robotic applications. FAST-LIVO2
+   integrates IMU, LiDAR, and image data through an efficient error-state
+   iterated Kalman filter (ESIKF). To address the dimensional mismatch
+   between LiDAR and image measurements, we adopt a sequential update
+   strategy. Efficiency is further enhanced using direct methods for LiDAR
+   and visual data fusion: the LiDAR module registers raw points without
+   extracting features, while the visual module minimizes photometric
+   errors without relying on feature extraction. Both LiDAR and visual
+   measurements are fused into a unified voxel map. The LiDAR module
+   constructs the geometric structure, while the visual module links image
+   patches to LiDAR points, enabling precise image alignment. Plane priors
+   from LiDAR points improve alignment accuracy and are refined dynamically
+   during the process. Additionally, an on-demand raycast operation and
+   real-time image exposure estimation enhance robustness. Extensive
+   experiments on benchmark and custom datasets demonstrate that FAST-LIVO2
+   outperforms state-of-the-art systems in accuracy, robustness, and
+   efficiency. Key modules are validated, and we showcase three
+   applications: UAV navigation highlighting real-time capabilities,
+   airborne mapping demonstrating high accuracy, and 3D model rendering
+   (mesh-based and NeRF-based) showcasing suitability for dense mapping.
+   Code and datasets are open-sourced on GitHub to benefit the robotics
+   community.
+RI , Hua/; Jiarong, Lin/LLM-3832-2024; REN, Yunfan/IST-6433-2023; wei, xu/MSY-6558-2025; Liu, Zheng/; Zheng, Chunran/LZE-1719-2025; Yuan, Chongjian/ABF-7447-2021
+OI , Hua/0000-0002-2270-125X; Jiarong, Lin/0000-0001-9954-6158; Liu,
+   Zheng/0000-0001-6176-5283; Zheng, Chunran/0000-0001-5974-3771; Yuan,
+   Chongjian/0000-0002-3741-5993
+Z8 3
+TC 98
+ZR 0
+ZA 0
+ZB 1
+ZS 0
+Z9 105
+SN 1552-3098
+EI 1941-0468
+DA 2024-12-19
+UT WOS:001375722500008
+ER
+
+PT J
+AU Kraljevic, Zeljko
+   Bean, Dan
+   Shek, Anthony
+   Bendayan, Rebecca
+   Hemingway, Harry
+   Yeung, Joshua Au
+   Deng, Alexander
+   Baston, Alfred
+   Ross, Jack
+   Idowu, Esther
+   Teo, James T.
+   Dobson, Richard J. B.
+TI Foresight-a generative pretrained transformer for modelling of patient
+   timelines using electronic health records: a retrospective modelling
+   study
+SO LANCET DIGITAL HEALTH
+VL 6
+IS 4
+BP e281
+EP e290
+DI 10.1016/S2589-7500(24)00025-6
+DT Article
+PD APR 2024
+PY 2024
+AB Background An electronic health record (EHR) holds detailed longitudinal
+   information about a patient's health status and general clinical
+   history, a large portion of which is stored as unstructured, free text.
+   Existing approaches to model a patient's trajectory focus mostly on
+   structured data and a subset of single-domain outcomes. This study aims
+   to evaluate the effectiveness of Foresight, a generative transformer in
+   temporal modelling of patient data, integrating both free text and
+   structured formats, to predict a diverse array of future medical
+   outcomes, such as disorders, substances (eg, to do with medicines,
+   allergies, or poisonings), procedures, and findings (eg, relating to
+   observations, judgements, or assessments). Methods Foresight is a novel
+   transformer-based pipeline that uses named entity recognition and
+   linking tools to convert EHR document text into structured, coded
+   concepts, followed by providing probabilistic forecasts for future
+   medical events, such as disorders, substances, procedures, and findings.
+   The Foresight pipeline has four main components: (1) CogStack (data
+   retrieval and preprocessing); (2) the Medical Concept Annotation Toolkit
+   (structuring of the free-text information from EHRs); (3) Foresight Core
+   (deep-learning model for biomedical concept modelling); and (4) the
+   Foresight web application. We processed the entire free-text portion
+   from three different hospital datasets (King's College Hospital [KCH],
+   South London and Maudsley [SLaM], and the US Medical Information Mart
+   for Intensive Care III [MIMIC-III]), resulting in information from 811
+   336 patients and covering both physical and mental health institutions.
+   We measured the performance of models using custom metrics derived from
+   precision and recall. Findings Foresight achieved a precision@10 (ie, of
+   10 forecasted candidates, at least one is correct) of 0<middle dot>68
+   (SD 0<middle dot>0027) for the KCH dataset, 0<middle dot>76 (0<middle
+   dot>0032) for the SLaM dataset, and 0<middle dot>88 (0<middle dot>0018)
+   for the MIMIC-III dataset, for forecasting the next new disorder in a
+   patient timeline. Foresight also achieved a precision@10 value of
+   0<middle dot>80 (0<middle dot>0013) for the KCH dataset, 0<middle dot>81
+   (0<middle dot>0026) for the SLaM dataset, and 0<middle dot>91 (0<middle
+   dot>0011) for the MIMIC-III dataset, for forecasting the next new
+   biomedical concept. In addition, Foresight was validated on 34 synthetic
+   patient timelines by five clinicians and achieved a relevancy of 33 (97%
+   [95% CI 91-100]) of 34 for the top forecasted candidate disorder. As a
+   generative model, Foresight can forecast follow-on biomedical concepts
+   for as many steps as required. Interpretation Foresight is a
+   general-purpose model for biomedical concept modelling that can be used
+   for real -world risk forecasting, virtual trials, and clinical research
+   to study the progression of disorders, to simulate interventions and
+   counterfactuals, and for educational purposes. Funding National Health
+   Service Artificial Intelligence Laboratory, National Institute for
+   Health and Care Research Biomedical Research Centre, and Health Data
+   Research UK. Copyright (c) 2024 The Author(s). Published by Elsevier
+   Ltd. This is an Open Access article under the CC BY 4.0 license.
+RI Au Yeung, Joshua/; Hemingway, Harry/C-1219-2009; Balston, Alfred/NOF-3678-2025; Bendayan, Rebecca/KBC-9674-2024; Ross, Jack/; Teo, James/D-9696-2011; dobson, richard/C-9269-2011
+OI Au Yeung, Joshua/0000-0002-9428-2146; Hemingway,
+   Harry/0000-0003-2279-0624; Balston, Alfred/0000-0001-8953-2211;
+   Bendayan, Rebecca/0000-0003-1461-556X; Ross, Jack/0009-0004-6064-6919;
+   Teo, James/0000-0002-6899-8319; dobson, richard/0000-0003-4224-9245
+ZB 16
+ZS 0
+Z8 2
+ZR 0
+TC 69
+ZA 0
+Z9 75
+EI 2589-7500
+DA 2024-05-11
+UT WOS:001215002200001
+PM 38519155
+ER
+
+PT J
+AU Xiao, Guorui
+   Xiao, Zhengyang
+   Zhou, Peiyuan
+   Jia, Xiaoxue
+   Wang, Ningbo
+   Zhao, Dongqing
+   Wei, Haopeng
+TI PPP based on factor graph optimization
+SO MEASUREMENT SCIENCE AND TECHNOLOGY
+VL 35
+IS 11
+AR 116307
+DI 10.1088/1361-6501/ad6680
+DT Article
+PD NOV 1 2024
+PY 2024
+AB Kalman or Kalman-related filtering methods are routinely applied in
+   precise point positioning (PPP). However, in robot simultaneous
+   localization and mapping (SLAM) systems, factor graph optimization (FGO)
+   has proven advantages over filtering methods in recent years, e.g.
+   reducing the linearization error and support of plug-and-play features
+   for multiple sensor fusion. Therefore, it would be interesting to apply
+   the FGO to PPP. In addition, it will also facilitate the tight
+   integration of PPP with Visual/LiDAR SLAM. In this work, PPP is solved
+   under the FGO framework. A factor graph for PPP has been constructed.
+   Results from 268 IGS-MGEX stations show that the FGO method can achieve
+   a similar performance to that of Kalman filtering. First, the
+   positioning accuracy in the convergence period can be improved for PPP
+   based on FGO because it optimizes the entire state variables based on
+   all the available observations. For applications that do not require
+   real-time processing, the observation after the current state, e.g.
+   future observations, can also be used to enhance the current state
+   estimation. Second, the accuracy of static PPP is almost the same for
+   the two methods with millimeter-accuracy for horizontal directions and
+   centimeter-accuracy for vertical directions. Third, the kinematic PPP
+   for both methods can achieve centimeter-level accuracy in horizontal
+   directions and decimeter-level accuracy in vertical directions. Although
+   the performance is comparable, it is noted that the computational
+   efficiency of the FGO method is still a problem. For each epoch, the
+   average elapsed time for Kalman filtering is 132 microseconds, while
+   that of FGO method is 9664 microseconds. The elapsed time of the FGO
+   method can be further improved if the fix-window optimization technique
+   is applied, which will be investigated in the future.
+RI Zhao, Dongqing/AAD-8599-2022; Wang, Ningbo/; XIAO, Guorui/IRZ-1791-2023
+OI Zhao, Dongqing/0000-0001-8615-2459; Wang, Ningbo/0000-0002-5400-6948;
+   XIAO, Guorui/0000-0003-1440-0446
+ZB 6
+ZS 0
+Z8 2
+ZA 0
+ZR 0
+TC 56
+Z9 58
+SN 0957-0233
+EI 1361-6501
+DA 2024-08-17
+UT WOS:001289747400001
+ER
+
+EF
