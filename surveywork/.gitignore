@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Output directories
+output/
+01_metadata/
+02_filtered/
+03_pdfs/
+04_txts/
+05_summaries/
+06_review/
+
+# Temp files
+*.tmp
+*.temp
+__temp_*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# Environment
+.env

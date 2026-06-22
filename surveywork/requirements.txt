@@ -1,0 +1,6 @@
+# WoS Parser
+pandas>=1.3.0
+
+# PDF Processor
+pymupdf>=1.19.0
+pikepdf>=5.0.0
